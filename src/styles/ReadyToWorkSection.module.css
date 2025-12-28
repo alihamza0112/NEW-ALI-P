@@ -1,0 +1,394 @@
+.backgroundSection {
+  position: relative;
+  min-height: 40vh;
+  background-color: var(--color-text-primary);
+  overflow: hidden;
+}
+
+.motionEffectsContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.motionEffectsLayer {
+  width: 100%;
+  height: 100%;
+  background-image: url("https://konstruktion.vamtam.com/wp-content/uploads/2022/10/GettyImages-1313854425.jpg");
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition-duration: 1s;
+  transition-property: transform, opacity;
+  transition-timing-function: cubic-bezier(0, 0.33, 0.07, 1.03);
+  --scale: 1.1714;
+  transform: scale(var(--scale));
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 30px;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.contentWrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.leftContent {
+  width: 60%;
+  max-width: 600px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.spacer {
+  height: 12vh;
+}
+
+.headlineContainer {
+  margin: 0 50px 0 0;
+  padding: 0 0 25px 0;
+}
+
+.headline {
+  display: block;
+  font-size: 54px;
+  line-height: 1.2;
+  text-align: left;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  text-transform: none;
+  font-style: normal;
+  letter-spacing: 1px;
+  word-spacing: 0px;
+}
+
+.headlineAnimationTypeWave .dynamicText {
+  opacity: 0;
+  white-space: nowrap;
+}
+
+.headlineLetters .dynamicLetter {
+  display: inline-block;
+  opacity: 0;
+  transform: scale(0);
+}
+
+.headlineAnimationTypeWave .dynamicLetter:not(.animationIn) {
+  animation: elementorHeadlineWaveDown 0.6s forwards;
+}
+
+.textWrapper {
+  vertical-align: bottom;
+}
+
+.plainText {
+  color: var(--color-white);
+  -webkit-text-stroke-color: var(--color-text-primary);
+  stroke: var(--color-text-primary);
+}
+
+.dynamicWrapper {
+  display: inline-block;
+  position: relative;
+  text-align: start;
+  transition: width 0.5s;
+  overflow: hidden;
+}
+
+.dynamicText {
+  display: inline-block;
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  color: var(--color-white);
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  word-spacing: 0px;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.dynamicWrapper .dynamicText.active {
+  position: relative;
+  opacity: 1;
+}
+
+.active {
+  position: relative;
+  opacity: 1;
+}
+
+.dynamicLetter {
+  display: inline-block;
+  opacity: 0;
+  transform: scale(0);
+}
+
+.animationIn {
+  animation: elementorHeadlineWaveUp 0.5s forwards;
+}
+
+.animationOut {
+  animation: elementorHeadlineWaveDown 0.5s forwards;
+}
+
+@keyframes elementorHeadlineWaveUp {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes elementorHeadlineWaveDown {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  60% {
+    opacity: 0;
+    transform: scale(0);
+  }
+}
+
+.buttonsContainer {
+  display: flex;
+  gap: 15px;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  width: 100%;
+  justify-content: flex-start;
+}
+
+/* Elementor Button Base Styles */
+.elementorButton {
+  background-color: #1e1e1e;
+  border-radius: 3px;
+  color: var(--color-white);
+  display: inline-block;
+  font-size: 11px;
+  line-height: 1;
+  padding: 34px 38px;
+  fill: var(--color-white);
+  text-align: center;
+  transition: all 0.3s;
+  text-decoration: none;
+  border: none;
+  box-shadow: none;
+  flex: 0 0 auto;
+  min-width: 200px;
+  white-space: nowrap;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 600;
+}
+
+.elementorButton:focus,
+.elementorButton:hover,
+.elementorButton:visited {
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.elementorButtonLink {
+  cursor: pointer;
+}
+
+.elementorSizeSm {
+  font-size: 15px;
+}
+
+.elementorButtonContentWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  justify-content: center;
+}
+
+.elementorButtonText {
+  display: inline-block;
+  text-decoration: inherit;
+}
+
+.vamtamBtnText {
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(currentColor 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+/* Hover Effects */
+.elementorButton:hover {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+
+.elementorButton:hover .vamtamBtnText {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.elementorButton:not(:hover):not(.hovered) .vamtamBtnText {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+.bottomSpacer {
+  height: 9vh;
+}
+
+.orangeAccent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: var(--color-accent);
+  z-index: 4;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .backgroundSection {
+    min-height: 50vh !important;
+  }
+  
+  .container {
+    height: 70vh !important;
+    max-width: 1024px;
+    padding: 0 20px;
+  }
+  
+  .motionEffectsLayer {
+    background-position: center left;
+  }
+  
+  .leftContent {
+    width: 70%;
+  }
+  
+  .headline {
+    font-size: 52px !important;
+    line-height: 1.2 !important;
+    letter-spacing: -1px !important;
+    word-spacing: 0px !important;
+  }
+  
+  .dynamicText {
+    line-height: 1.2 !important;
+    letter-spacing: -1px !important;
+    word-spacing: 0px !important;
+  }
+  
+  .buttonsContainer {
+    gap: 12px !important;
+  }
+  
+  .elementorButton {
+    padding: 32px 20px !important;
+    font-size: 12px !important;
+    min-width: 200px !important;
+    font-weight: 600 !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .backgroundSection {
+    min-height: 60vh !important;
+  }
+  
+  .container {
+    height: 80vh !important;
+    padding: 0 15px;
+  }
+  
+  .motionEffectsLayer {
+    background-position: center right;
+  }
+  
+  .leftContent {
+    width: 100%;
+    align-items: flex-start;
+    text-align: left;
+  }
+  
+  .headline {
+    font-size: 46px !important;
+    line-height: 1.2 !important;
+    letter-spacing: -1px !important;
+    word-spacing: 0px !important;
+    text-align: left !important;
+  }
+  
+  .dynamicText {
+    line-height: 1.2 !important;
+    letter-spacing: -1px !important;
+    word-spacing: 0px !important;
+  }
+  
+  .headlineContainer {
+    margin: 0 !important;
+    padding: 0 0 25px 0 !important;
+  }
+  
+  .buttonsContainer {
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    gap: 15px !important;
+    flex-wrap: nowrap !important;
+    align-items: flex-start !important;
+  }
+  
+  .elementorButton {
+    padding: 30px 25px !important;
+    font-size: 14px !important;
+    margin: 0 !important;
+    min-width: 220px !important;
+    font-weight: 600 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .headline {
+    font-size: 32px;
+  }
+  
+  .elementorButton {
+    padding: 18px 8px;
+    font-size: 10px;
+    min-width: 140px;
+    font-weight: 600;
+  }
+}

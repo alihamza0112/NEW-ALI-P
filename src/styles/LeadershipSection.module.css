@@ -1,0 +1,1034 @@
+/* ===== ORIGINAL ELEMENTOR STYLES ===== */
+.elementorSection {
+  margin-top: 80px;
+  margin-bottom: 110px;
+  padding: 0 30px;
+  background: white;
+  position: relative;
+}
+
+.elementorTopSection {
+  position: relative;
+}
+
+.elementorSectionBoxed {
+  position: relative;
+}
+
+.elementorSectionHeightDefault {
+  position: relative;
+}
+
+.elementorContainer {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  max-width: 1280px;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.elementorColumnGapNo {
+  gap: 0;
+}
+
+.elementorColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorCol33 {
+  width: 33.333%;
+  flex: 0 0 33.333%;
+}
+
+.elementorCol66 {
+  width: 66.666%;
+  flex: 0 0 66.666%;
+}
+
+.elementorTopColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorWidgetWrap {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.elementorElementPopulated {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.elementorElement {
+  position: relative;
+  width: 100%;
+  --flex-direction: initial;
+  --flex-wrap: initial;
+  --justify-content: initial;
+  --align-items: initial;
+  --align-content: initial;
+  --gap: initial;
+  --flex-basis: initial;
+  --flex-grow: initial;
+  --flex-shrink: initial;
+  --order: initial;
+  --align-self: initial;
+  align-self: var(--align-self);
+  flex-basis: var(--flex-basis);
+  flex-grow: var(--flex-grow);
+  flex-shrink: var(--flex-shrink);
+  order: var(--order);
+}
+
+.elementorElement:where(.e-con-full, .elementor-widget) {
+  align-content: var(--align-content);
+  align-items: var(--align-items);
+  flex-direction: var(--flex-direction);
+  flex-wrap: var(--flex-wrap);
+  gap: var(--row-gap) var(--column-gap);
+  justify-content: var(--justify-content);
+}
+
+.elementorWidget {
+  position: relative;
+}
+
+.elementorWidgetContainer {
+  position: relative;
+  width: 100%;
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s, transform var(--e-transform-transition-duration, 0.4s);
+}
+
+/* ===== LEFT COLUMN STYLES ===== */
+.elementorColumn:first-child > .elementorWidgetWrap > .elementorWidget:not(.elementorWidget__width-auto):not(.elementorWidget__width-initial):not(:last-child):not(.elementor-absolute) {
+  margin-bottom: 50px;
+}
+
+.elementorColumn:first-child > .elementorElementPopulated {
+  padding: 70px 15px 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.elementorWidgetHeading > .elementorWidgetContainer {
+  margin: 0px 0px 0px 0px;
+}
+
+.elementorHeadingTitle {
+  line-height: 1.2;
+  margin: 0 0 30px 0;
+  padding: 0;
+  color: var(--color-black);
+  font-family: 'Roboto', sans-serif;
+  font-size: 58px;
+  font-weight: 500;
+  text-transform: none;
+  font-style: normal;
+  letter-spacing: 0px;
+  word-spacing: 0px;
+  text-align: left;
+  transition: color 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  display: inline-block;
+}
+
+.elementorHeadingTitle::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: var(--color-accent);
+  transition: width 0.3s ease;
+}
+
+.elementorHeadingTitle:hover {
+  color: var(--color-accent);
+}
+
+.elementorHeadingTitle:hover::after {
+  width: 100%;
+}
+
+.elementorSizeDefault {
+  font-size: 58px;
+}
+
+/* ===== BUTTON WIDGET STYLES ===== */
+.vamtamHasThemeWidgetStyles {
+  position: relative;
+}
+
+.vamtamHasUnderlineAnim {
+  position: relative;
+}
+
+.elementorWidgetButton {
+  position: relative;
+  width: auto;
+  max-width: auto;
+}
+
+.elementorWidgetButton > .elementorWidgetContainer {
+  margin: 0px 0px 0px 0px;
+}
+
+.elementorButtonWrapper {
+  position: relative;
+}
+
+.elementorButton {
+  background-color: var(--color-black);
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 1.4;
+  letter-spacing: 0px;
+  color: var(--color-white);
+  border: 2px solid var(--color-black);
+  border-radius: 0px;
+  padding: 13px 30px;
+  display: inline-block;
+  text-decoration: none;
+  transition: all 0.3s;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.elementorButton:hover,
+.elementorButton:focus {
+  background-color: var(--color-white);
+  color: var(--color-black);
+  border-style: solid;
+  border-color: var(--color-black);
+  border-radius: 0px 0px 0px 0px;
+}
+
+.elementorButtonLink {
+  text-decoration: none;
+}
+
+.elementorSizeSm {
+  font-size: 16px;
+}
+
+.elementorButtonContentWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  justify-content: center;
+}
+
+.elementorButtonText {
+  display: inline-block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.vamtamBtnText {
+  display: inline;
+  padding-bottom: var(--vamtam-underline-spacing, var(--vamtam-global-underline-spacing, 1px));
+  background-image: linear-gradient(var(--vamtam-underline-bg-color, var(--vamtam-global-underline-bg-color, currentColor)) 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  color: inherit;
+  text-decoration: none;
+}
+
+.elementorButton:hover .vamtamBtnText {
+  background-position: 100% 100%;
+  background-size: 100% var(--vamtam-underline-width, var(--vamtam-global-underline-width, 1px));
+}
+
+.elementorButton:not(:hover):not(.hovered) .vamtamBtnText {
+  background-position: 0 100%;
+  background-size: 0% var(--vamtam-underline-width, var(--vamtam-global-underline-width, 1px));
+}
+
+/* ===== RIGHT COLUMN STYLES ===== */
+.elementorColumn:last-child > .elementorElementPopulated {
+  padding: 0 25px 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+/* ===== POSTS WIDGET STYLES ===== */
+.elementorWidgetPosts {
+  --vamtam-cols: 1;
+  --grid-row-gap: 0px;
+  --vamtam-content-padding: 110px 100px 0px 30px;
+  --grid-column-gap: 10px;
+  --vamtam-col-hint: -10px;
+  --vamtam-img-spacing: 0px;
+  position: relative;
+}
+
+.vamtamHasHrLayout {
+  position: relative;
+}
+
+.vamtamHasNav {
+  position: relative;
+}
+
+.vamtamHasTitleUnderlineAnim {
+  position: relative;
+}
+
+.elementorPostsContainer {
+  display: grid;
+  grid-column-gap: var(--grid-column-gap);
+  grid-row-gap: var(--grid-row-gap);
+  align-items: stretch;
+}
+
+.elementorGrid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+}
+
+.elementorGridItem {
+  min-width: 0;
+}
+
+/* ===== POST STYLES ===== */
+.elementorPost {
+  display: flex;
+  flex-direction: row;
+  margin: 0;
+  padding: 0;
+  transition-duration: 0.25s;
+  transition-property: background, border, box-shadow;
+  overflow: hidden;
+  align-items: flex-start;
+  gap: 0;
+  width: 100%;
+}
+
+.elementorPostThumbnailLink {
+  flex-shrink: 0;
+  width: 50%;
+  margin-right: 0px;
+  order: 0;
+  display: block;
+  position: relative;
+  transition: none;
+  border-radius: 0;
+  overflow: hidden;
+  height: auto;
+}
+
+.elementorPostThumbnail {
+  overflow: hidden;
+  position: relative;
+  transition-duration: 0.9s;
+}
+
+.elementorPostThumbnail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  transition: filter 0.3s;
+  max-height: none;
+  max-width: none;
+}
+
+.elementorPost:hover .elementorPostThumbnail {
+  transform: scale(1.2);
+  transition-duration: 1.2s;
+}
+
+.elementorPostText {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 110px 100px 0px 30px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 50%;
+  box-sizing: border-box;
+}
+
+.elementorPostTitle {
+  font-size: 30px;
+  margin: 0 0 10px 0;
+  color: #000000;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.4;
+  letter-spacing: 0px;
+  word-spacing: 0px;
+  text-align: left;
+  transition: color 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  display: inline-block;
+}
+
+.elementorPostTitle::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #FB6400;
+  transition: width 0.3s ease;
+}
+
+.elementorPostTitle:hover {
+  color: #FB6400;
+}
+
+.elementorPostTitle:hover::after {
+  width: 100%;
+}
+
+.elementorPostTitle a {
+  display: inline;
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.elementorPostTitle a:hover {
+  color: #FB6400;
+}
+
+.elementorPostExcerpt {
+  margin-bottom: 10px;
+  flex-grow: 1;
+}
+
+.elementorPostExcerpt p {
+  color: #000000;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  text-decoration: none;
+  line-height: 1.6;
+  letter-spacing: 0px;
+  word-spacing: 0px;
+  margin: 0 0 1em 0;
+  text-align: left;
+  width: 100%;
+}
+
+.elementorPostExcerpt p:empty {
+  display: none;
+}
+
+.elementorPostExcerpt b {
+  font-weight: 700;
+}
+
+/* ===== NAVIGATION STYLES ===== */
+.vamtamNav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+  z-index: 10;
+}
+
+.vamtamNavBtn {
+  cursor: pointer;
+  pointer-events: all;
+  position: absolute;
+  display: flex;
+  height: 48px;
+  width: 48px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #f5f5f5;
+  border: 1px solid #f5f5f5;
+  border-radius: 0px;
+  z-index: 15;
+  opacity: 1;
+  transition: opacity 0.15s ease;
+  flex-flow: column nowrap;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.vamtamNavBtnPrev {
+  left: -24px;
+}
+
+.vamtamNavBtnNext {
+  right: -24px;
+}
+
+.vamtamNavBtn i {
+  pointer-events: none;
+  text-align: center;
+  font-size: 16px;
+  font-weight: normal;
+  color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vamtamNavBtn:hover {
+  background-color: #ff6b35;
+  border-color: #ff6b35;
+}
+
+.vamtamNavBtn:hover i {
+  color: #ffffff;
+}
+
+/* ===== ADDITIONAL ELEMENTOR CLASSES ===== */
+.elementorGrid1 {
+  --vamtam-cols: 1;
+  --grid-row-gap: 0px;
+  --vamtam-content-padding: 110px 100px 0px 30px;
+  --grid-column-gap: 10px;
+  --vamtam-col-hint: -10px;
+  --vamtam-img-spacing: 0px;
+}
+
+.elementorPostsThumbnailLeft {
+  position: relative;
+}
+
+.elementorGridTablet1 {
+  position: relative;
+}
+
+.elementorPostsThumbnailMobileTop {
+  position: relative;
+}
+
+.vamtamNavPosMobileCustom {
+  position: relative;
+}
+
+.vamtamHasNavOnMobile {
+  position: relative;
+}
+
+.vamtamNavPosCustom {
+  position: relative;
+}
+
+.elementorGridMobile1 {
+  position: relative;
+}
+
+.elementorWidgetGlobal {
+  position: relative;
+}
+
+.elementorGlobal10925 {
+  position: relative;
+}
+
+.elementorPostsSkinVamtamClassic {
+  position: relative;
+}
+
+/* ===== POST CLASSES ===== */
+.post10837 {
+  position: relative;
+}
+
+.page {
+  position: relative;
+}
+
+.typePage {
+  position: relative;
+}
+
+.statusPublish {
+  position: relative;
+}
+
+.hasPostThumbnail {
+  position: relative;
+}
+
+.hentry {
+  position: relative;
+}
+
+/* ===== IMAGE CLASSES ===== */
+.attachmentFull {
+  position: relative;
+}
+
+.sizeFull {
+  position: relative;
+}
+
+.wpImage2137 {
+  position: relative;
+}
+
+.entered {
+  position: relative;
+}
+
+.lazyloaded {
+  position: relative;
+}
+
+/* ===== NAVIGATION DISABLED STATE ===== */
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ===== THEME ICONS ===== */
+.vamtamtheme {
+  font-family: 'theme-icons' !important;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.vamtamThemeArrowLeft {
+  font-family: 'theme-icons' !important;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.vamtamThemeArrowLeft:before {
+  content: "\e912";
+}
+
+.vamtamThemeArrowRight {
+  font-family: 'theme-icons' !important;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.vamtamThemeArrowRight:before {
+  content: "\e900";
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .elementorGridTablet1 .elementorGrid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  
+  .elementorSection {
+    margin-top: 60px;
+    margin-bottom: 85px;
+  }
+  
+  .elementorColumn:first-child > .elementorElementPopulated {
+    padding: 0 15px 0 0;
+    padding-left: 0;
+  }
+  
+  .elementorColumn:last-child > .elementorElementPopulated {
+    padding: 0 25px 0 0;
+  }
+  
+  .elementorWidgetPosts {
+    --vamtam-cols: 1;
+    --vamtam-content-padding: 30px 25px 0px 20px;
+  }
+  
+  .elementorPostText {
+    padding: 30px 25px 0px 20px;
+  }
+  
+  .elementorSection > .elementorContainer {
+    flex-wrap: wrap;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 48px;
+    line-height: 1.2;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+    margin-bottom: 20px;
+  }
+  
+  .elementorPostTitle,
+  .elementorPostTitle a {
+    font-size: 24px;
+    line-height: 1.4;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+  }
+  
+  .elementorPostExcerpt p {
+    font-size: 13px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+  }
+  
+  .elementorButton {
+    font-size: 14px;
+    line-height: 1.4;
+    letter-spacing: 0px;
+    padding: 10px 25px;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementorGridMobile1 .elementorGrid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  
+  .elementorSection {
+    margin-top: 40px;
+    margin-bottom: 20px;
+  }
+  
+  .elementorColumn:first-child > .elementorWidgetWrap > .elementorWidget:not(.elementorWidget__width-auto):not(.elementorWidget__width-initial):not(:last-child):not(.elementor-absolute) {
+    margin-bottom: 20px;
+  }
+  
+  .elementorColumn:first-child > .elementorElementPopulated {
+    margin-block-start: 0px;
+    margin-inline-start: 0px;
+    margin-block-end: 0px;
+    margin-inline-end: 0px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 0px;
+    padding: 0 20px 20px 20px;
+    padding-left: 0;
+  }
+  
+  .elementorColumn:last-child > .elementorElementPopulated {
+    padding: 0 20px 0 20px;
+  }
+  
+  .elementorWidgetPosts {
+    --vamtam-cols: 1;
+    --vamtam-content-padding: 0px 0px 0px 0px;
+    --grid-column-gap: 10px;
+    --vamtam-col-hint: -10px;
+    --vamtam-img-spacing: 0px;
+  }
+  
+  .elementorPostThumbnailLink {
+    width: 100%;
+  }
+  
+  .elementorPostText {
+    padding: 0px 0px 0px 0px;
+  }
+  
+  .vamtamNav {
+    --vamtam-nav-prev-x: 50%;
+    --vamtam-nav-prev-y: 50%;
+    --vamtam-nav-next-x: 50%;
+    --vamtam-nav-next-y: 50%;
+  }
+  
+  .vamtamNavBtnPrev {
+    left: 1px !important;
+    top: 25% !important;
+    transform: translateY(-50%) !important;
+  }
+  
+  .vamtamNavBtnNext {
+    right: 1px !important;
+    top: 25% !important;
+    transform: translateY(-50%) !important;
+  }
+  
+  .elementorPost {
+    display: block;
+  }
+  
+  .elementorPostThumbnailLink {
+    margin-bottom: 20px;
+  }
+  
+  .elementorPostText {
+    width: 100%;
+  }
+  
+  .elementorColumn {
+    width: 100%;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 46px;
+    line-height: 1.2;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+    margin-bottom: 15px;
+  }
+  
+  .elementorPostTitle,
+  .elementorPostTitle a {
+    font-size: 22px;
+    line-height: 1.4;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+  }
+  
+  .elementorPostExcerpt p {
+    font-size: 12px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+  }
+  
+  .elementorButton {
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: 0px;
+    padding: 8px 20px;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  /* Reduce button top spacing for tablet view */
+  .elementorButtonWrapper {
+    margin-top: 25px;
+  }
+  
+  .elementorButton {
+    margin-top: 15px;
+  }
+  
+  /* Add more space between button and image */
+  .elementorColumn:first-child > .elementorElementPopulated {
+    padding-bottom: 30px;
+  }
+}
+
+@media (min-width: 768px) {
+  .elementorColumn.elementorCol33 {
+    width: 33.333%;
+  }
+  
+  .elementorColumn.elementorCol66 {
+    width: 66.666%;
+  }
+}
+
+/* ===== HOVER EFFECTS ===== */
+@media (pointer: fine) {
+  .vamtamHasNav:hover .vamtamNav {
+    opacity: 1;
+  }
+  
+  .vamtamHasNav:hover .vamtamNavBtn {
+    opacity: 1;
+  }
+  
+  .vamtamHasNav:hover .vamtamNavBtn.disabled {
+    opacity: 1;
+  }
+}
+
+/* ===== ALWAYS SHOW NAVIGATION ON HOVER ===== */
+.elementorWidgetPosts:hover .vamtamNav {
+  opacity: 1;
+}
+
+.elementorWidgetPosts:hover .vamtamNavBtn {
+  opacity: 1;
+}
+
+.elementorWidgetPosts:hover .vamtamNavBtn.disabled {
+  opacity: 1;
+}
+
+/* ===== FORCE RESPONSIVE FULL WIDTH ===== */
+@media (max-width: 1024px) {
+  /* Tablet - Force everything to full width */
+  .elementorSection .elementorContainer {
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 20px !important;
+  }
+  
+  .elementorSection .elementorColumn {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .elementorSection .elementorPost {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .elementorSection .elementorPostThumbnailLink {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 25px !important;
+    height: 400px !important;
+  }
+  
+  .elementorSection .elementorPostThumbnail img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 400px !important;
+    object-fit: cover !important;
+  }
+  
+  .elementorSection .elementorPostText {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 30px 25px 0px 20px !important;
+    margin: 0 !important;
+  }
+  
+  .elementorSection .elementorPostTitle,
+  .elementorSection .elementorPostTitle a {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 28px !important;
+    line-height: 1.3 !important;
+  }
+  
+  .elementorSection .elementorPostExcerpt p {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+  }
+  
+  .vamtamNav {
+    --vamtam-nav-prev-x: 50%;
+    --vamtam-nav-prev-y: 50%;
+    --vamtam-nav-next-x: 50%;
+    --vamtam-nav-next-y: 50%;
+  }
+  
+  .vamtamNavBtnPrev {
+    left: 1px !important;
+    top: 25% !important;
+    transform: translateY(-50%) !important;
+  }
+  
+  .vamtamNavBtnNext {
+    right: 1px !important;
+    top: 25% !important;
+    transform: translateY(-50%) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Mobile - Force everything to full width */
+  .elementorSection .elementorContainer {
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 15px !important;
+  }
+  
+  .elementorSection .elementorColumn {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .elementorSection .elementorPost {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    flex-direction: column !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .elementorSection .elementorPostThumbnailLink {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 25px !important;
+    height: 350px !important;
+  }
+  
+  .elementorSection .elementorPostThumbnail img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 350px !important;
+    object-fit: cover !important;
+  }
+  
+  .elementorSection .elementorPostText {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0px 0px 0px 0px !important;
+    margin: 0 !important;
+  }
+  
+  .elementorSection .elementorPostTitle,
+  .elementorSection .elementorPostTitle a {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 26px !important;
+    line-height: 1.3 !important;
+  }
+  
+  .elementorSection .elementorPostExcerpt p {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+}

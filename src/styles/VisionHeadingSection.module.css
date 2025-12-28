@@ -1,0 +1,287 @@
+/* ===== VISION HEADING SECTION ===== */
+.visionHeadingSection {
+  position: relative;
+  padding: 80px 30px;
+  background-color: var(--color-white);
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.contentWrapper {
+  display: flex;
+  gap: 0;
+  align-items: flex-start;
+}
+
+.leftColumn {
+  width: 50%;
+}
+
+.rightColumn {
+  width: 50%;
+}
+
+.headingWrapper {
+  text-align: left;
+  max-width: 700px;
+}
+
+.visionHeading {
+  font-family: 'Roboto', Arial, sans-serif;
+  width: 700px;
+  font-size: 32px;
+  margin-top: -90px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  line-height: 1.3;
+  letter-spacing: normal;
+  text-transform: none;
+  padding: 0;
+}
+
+/* ===== PROJECT SHOWCASE SECTION ===== */
+.projectShowcaseSection {
+  position: relative;
+  margin-top: 40px;
+  margin-bottom: 0px;
+  padding: 0 30px;
+}
+
+.projectShowcaseSection .contentWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.imageSection {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0;
+}
+
+.projectImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.9s ease;
+  min-height: 400px;
+}
+
+.imageWrapper:hover .projectImage {
+  transform: scale(1.2);
+  transition-duration: 1.2s;
+}
+
+/* ===== ELEMENTOR POSTS STYLING ===== */
+.elementorPostsContainer {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 35px 30px;
+  align-items: stretch;
+}
+
+.elementorPostThumbnail {
+  overflow: hidden;
+  position: relative;
+  padding-bottom: calc(0.5 * 100%);
+}
+
+.elementorPostThumbnailLink {
+  display: block;
+  position: relative;
+  width: 100%;
+  margin-bottom: 10px;
+  transition: none;
+}
+
+.elementorPostThumbnailLink img {
+  display: block;
+  max-height: none;
+  max-width: none;
+  transition: filter 0.3s;
+  width: 100%;
+  height: auto;
+  left: calc(50% + 1px);
+  position: absolute;
+  top: calc(50% + 1px);
+  transform: scale(1.01) translate(-50%, -50%);
+}
+
+/* ===== STATION HOME PROJECT DETAILS ===== */
+.elementorPost {
+  display: none !important;
+  padding: 20px 80px 20px 40px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-primary);
+  margin-top: -105px;
+  position: relative;
+  z-index: 2;
+  flex-direction: column;
+  transition-duration: 0.25s;
+  transition-property: background, border, box-shadow;
+}
+
+.elementorPostMetaData {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  line-height: 1.3em;
+  margin-bottom: 5px;
+}
+
+.vamtamPostCategories {
+  display: flex;
+}
+
+.vamtamPostCategories a {
+  color: inherit;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.vamtamPostCategories a:hover {
+  color: var(--color-accent);
+}
+
+.elementorPostText {
+  display: block;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.elementorPostTitle {
+  font-size: 18px;
+  margin: 0;
+  margin-bottom: 0px;
+}
+
+.elementorPostTitle a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s;
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(currentColor 0 0);
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  transition: background-size 0.5s ease, background-position 0s 0.5s;
+}
+
+.elementorPostTitle a:hover {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.elementorPostTitle a:not(:hover):not(.hovered) {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .visionHeadingSection {
+    padding: 40px 30px;
+  }
+  
+  .headingWrapper {
+    max-width: 550px;
+  }
+  
+  .visionHeading {
+    font-size: 36px;
+    margin-top: 10px;
+  }
+  
+  .projectShowcaseSection {
+    margin-top: 20px;
+  }
+  
+  .elementorPost {
+    padding: 20px 60px 20px 30px;
+  }
+  
+  .imageWrapper {
+    padding-bottom: calc(1.8 * 100%);
+  }
+}
+
+@media (max-width: 767px) {
+  .visionHeadingSection {
+    padding: 25px 20px;
+  }
+  
+  .contentWrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .leftColumn {
+    width: 100%;
+  }
+  
+  .rightColumn {
+    width: 100%;
+  }
+  
+  .headingWrapper {
+    max-width: 100%;
+  }
+  
+  .visionHeading {
+    font-size: 28px;
+    line-height: 1.4;
+    margin-top: 15px;
+    width: 100%;
+  }
+  
+  .projectShowcaseSection {
+    margin-top: 20px;
+    padding: 0 20px;
+  }
+  
+  .imageWrapper {
+    padding-bottom: calc(2.0 * 100%);
+  }
+  
+  .elementorPost {
+    padding: 20px 40px 20px 20px;
+    margin-top: -80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .visionHeadingSection {
+    padding: 20px 15px;
+  }
+  
+  .visionHeading {
+    font-size: 24px;
+    margin-top: 10px;
+    width: 100%;
+  }
+  
+  .elementorPost {
+    padding: 15px 30px 15px 15px;
+    margin-top: -60px;
+  }
+  
+  .elementorPostTitle {
+    font-size: 16px;
+  }
+  
+  .imageWrapper {
+    padding-bottom: calc(2.2 * 100%);
+  }
+}

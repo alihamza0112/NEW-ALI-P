@@ -1,0 +1,532 @@
+/* ===== PROJECTS GRID SECTION ===== */
+.projectsGridSection {
+  margin-top: 35px;
+  margin-bottom: 200px;
+  position: relative;
+}
+
+/* Override global scrollbar for this section */
+.projectsGridSection * {
+  scrollbar-width: none !important;
+  scrollbar-color: transparent transparent !important;
+}
+
+.projectsGridSection *::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+  display: none !important;
+}
+
+.projectsGridSection *::-webkit-scrollbar-track {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.projectsGridSection *::-webkit-scrollbar-thumb {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.projectsGridSection *::-webkit-scrollbar-thumb:hover {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Hide any lines, borders, or dividers */
+.projectsGridSection * {
+  border-bottom: none !important;
+  border-top: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Hide any progress bars, pagination dots, or navigation indicators */
+.projectsGridSection::after,
+.projectsGridSection::before {
+  display: none !important;
+}
+
+/* Hide any slider/carousel indicators */
+.projectsGridSection .slick-dots,
+.projectsGridSection .swiper-pagination,
+.projectsGridSection .elementor-pagination,
+.projectsGridSection .vamtam-pagination,
+.projectsGridSection .carousel-indicators,
+.projectsGridSection .slider-nav,
+.projectsGridSection .nav-dots {
+  display: none !important;
+}
+
+/* Hide any progress/loading bars */
+.projectsGridSection .progress-bar,
+.projectsGridSection .loading-bar,
+.projectsGridSection .vamtam-progress {
+  display: none !important;
+}
+
+.elementorContainer {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  max-width: 1280px;
+}
+
+.elementorColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+  width: 100%;
+}
+
+.elementorWidgetWrap {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+/* ===== VAMTAM THEME WIDGET STYLES ===== */
+.vamtamHasThemeWidgetStyles {
+  --vamtam-cols: 3;
+  --grid-row-gap: 35px;
+  --grid-column-gap: 60px;
+  --vamtam-col-hint: -60px;
+  --vamtam-img-spacing: 15px;
+}
+
+/* Original horizontal layout with hidden scrollbar */
+.vamtamHasHrLayout .elementorPostsContainer {
+  --scroller-padding: 0px !important; /* Only this changed - removed padding */
+  --col-size: calc((100% / var(--vamtam-cols)) - var(--vamtam-col-gap, 60px) - calc(var(--vamtam-col-hint) / var(--vamtam-cols)));
+  grid-auto-flow: column; /* Back to original */
+  grid-template-columns: var(--col-size); /* Back to original */
+  grid-auto-columns: var(--col-size); /* Back to original */
+  overflow-x: auto; /* Back to original */
+  overflow-y: hidden; /* Back to original */
+  padding-bottom: 0px !important; /* Only this changed - removed padding */
+  scroll-behavior: smooth; /* Back to original */
+}
+
+/* Hide scrollbar by default */
+.vamtamHasHrLayout .elementorPostsContainer::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.vamtamHasHrLayout .elementorPostsContainer::-webkit-scrollbar-track {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.vamtamHasHrLayout .elementorPostsContainer::-webkit-scrollbar-thumb {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Hide scrollbar on hover too */
+.projectsGridSection:hover .vamtamHasHrLayout .elementorPostsContainer::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.projectsGridSection:hover .vamtamHasHrLayout .elementorPostsContainer::-webkit-scrollbar-track {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.projectsGridSection:hover .vamtamHasHrLayout .elementorPostsContainer::-webkit-scrollbar-thumb {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.projectsGridSection:hover .vamtamHasHrLayout .elementorPostsContainer::-webkit-scrollbar-thumb:hover {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.projectsGridSection:hover .vamtamHasHrLayout .elementorPostsContainer::-webkit-scrollbar-thumb:hover {
+  display: none;
+}
+
+/* ===== GRID LAYOUT ===== */
+.elementorGrid3 .elementorGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-column-gap: var(--grid-column-gap, 60px);
+  grid-row-gap: var(--grid-row-gap, 35px);
+}
+
+.elementorGridTablet2 .elementorGrid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.elementorGridMobile1 .elementorGrid {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+/* ===== PROJECT CARDS ===== */
+.elementorPost {
+  display: flex;
+  flex-direction: column;
+  transition-duration: 0.25s;
+  transition-property: background, border, box-shadow;
+  overflow: hidden;
+}
+
+.elementorGridItem {
+  min-width: 0;
+}
+
+/* ===== PROJECT THUMBNAIL ===== */
+.vamtamPostThumbWrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.elementorPostThumbnail {
+  padding-bottom: calc(1.2 * 100%);
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--vamtam-img-border-radius, 0);
+  -webkit-mask-image: radial-gradient(white, black);
+  mask-image: radial-gradient(white, black);
+  transition-duration: 0.9s;
+}
+
+.elementorPost:hover .elementorPostThumbnail {
+  transform: scale(1.2);
+  transition-duration: 1.2s;
+}
+
+.elementorPostThumbnailLink {
+  display: block;
+  position: relative;
+  width: 100%;
+  margin-bottom: 15px;
+  transition: none;
+}
+
+.projectImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+  position: absolute;
+  top: calc(50% + 1px);
+  left: calc(50% + 1px);
+  transform: scale(1.01) translate(-50%, -50%);
+}
+
+.elementorFitHeight .projectImage {
+  height: 100%;
+  width: auto;
+}
+
+/* Hover Effects - Fixed to prevent text covering */
+.elementorPost:hover .elementorPostThumbnail {
+  transform: scale(1.05);
+  transition-duration: 0.6s;
+}
+
+.elementorPost:hover .projectImage {
+  transform: scale(1.05) translate(-50%, -50%);
+  transition-duration: 0.6s;
+}
+
+/* ===== READ MORE WRAP ===== */
+.vamtamReadMoreWrap {
+  overflow: hidden;
+  display: flex;
+  flex-flow: row-reverse nowrap;
+  justify-content: flex-end;
+  align-items: stretch;
+  position: absolute;
+  bottom: var(--vamtam-img-spacing, 0);
+  right: 0;
+}
+
+.vamtamReadMoreIcon {
+  z-index: 1;
+  font-size: 22px;
+  padding: 10px 17px;
+  background-color: var(--vamtam-accent-color-5, var(--color-white));
+  color: var(--vamtam-accent-color-1, var(--color-text-primary));
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 0;
+  width: auto;
+  height: auto;
+  box-shadow: 0 2px 4px var(--color-shadow);
+}
+
+.vamtamReadMoreIcon:hover {
+  color: var(--vamtam-accent-color-2, var(--color-accent));
+}
+
+.elementorPostReadMore {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-self: auto;
+  padding: 15px 20px;
+  background-color: var(--vamtam-accent-color-5, var(--color-white));
+  color: var(--color-text-primary);
+  font-family: var(--e-global-typography-vamtam_h6-font-family, sans-serif);
+  font-size: var(--e-global-typography-vamtam_h6-font-size, 12px);
+  font-weight: var(--e-global-typography-vamtam_h6-font-weight, 700);
+  text-decoration: none;
+  transform-origin: center right;
+  translate: 100% 0%;
+  transition: translate 0.7s ease, color 0.3s ease;
+}
+
+.elementorPostReadMore:hover {
+  translate: 0%;
+}
+
+.vamtamReadMoreIcon:hover + .elementorPostReadMore {
+  translate: 0%;
+}
+
+/* ===== POST META DATA ===== */
+.elementorPostMetaData {
+  color: var(--e-global-color-vamtam_accent_4, var(--color-text-tertiary));
+  font-family: var(--e-global-typography-vamtam_h6-font-family, sans-serif);
+  font-size: var(--e-global-typography-vamtam_h6-font-size, 12px);
+  font-weight: var(--e-global-typography-vamtam_h6-font-weight, 400);
+  line-height: 1.3em;
+  margin-bottom: 5px;
+  padding: var(--vamtam-content-padding, 0);
+}
+
+.vamtamPostCategories {
+  display: flex;
+}
+
+.vamtamPostCategories a {
+  color: inherit;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.vamtamPostCategories a:not(:first-of-type) {
+  padding-left: 5px;
+}
+
+.vamtamPostCategories a:hover {
+  color: var(--color-accent);
+}
+
+/* ===== POST TITLE ===== */
+.elementorPostText {
+  display: block;
+  flex-direction: column;
+  flex-grow: 1;
+  width: 100%;
+}
+
+.elementorPostTitle {
+  font-size: 24px;
+  margin: 0;
+  margin-bottom: 0 !important;
+  position: relative;
+}
+
+.elementorPostTitle a {
+  color: var(--color-text-primary);
+  font-family: var(--e-global-typography-vamtam_h4-font-family, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif);
+  font-size: var(--e-global-typography-vamtam_h4-font-size, 24px);
+  font-weight: var(--e-global-typography-vamtam_h4-font-weight, 500);
+  text-decoration: none !important;
+  display: inline;
+  padding-bottom: var(--vamtam-title-underline-spacing, 1px);
+  background-image: linear-gradient(var(--vamtam-title-underline-bg-color, currentColor) 0 0);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% var(--vamtam-title-underline-width, 1px);
+  transition: background-size 0.5s, background-position 0s 0.5s;
+}
+
+.elementorPostTitle a:hover {
+  color: var(--color-accent);
+  text-decoration: none !important;
+  background-position: 100% 100%;
+  background-size: 100% var(--vamtam-title-underline-width, 1px);
+}
+
+/* ===== NAVIGATION ARROWS ===== */
+.vamtamNav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+  display: none !important; /* Completely hide navigation arrows */
+  visibility: hidden !important;
+}
+
+/* Show navigation arrows only on hover - DISABLED */
+.projectsGridSection:hover .vamtamNav {
+  opacity: 1;
+  display: none !important; /* Keep hidden even on hover */
+  visibility: hidden !important;
+}
+
+.vamtamNavBtn {
+  cursor: pointer;
+  pointer-events: all;
+  position: absolute;
+  display: none !important; /* Hide all navigation buttons */
+  visibility: hidden !important;
+  height: 48px;
+  width: 48px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-white);
+  border-radius: 0px;
+  z-index: 1;
+  opacity: 1;
+  transition: opacity 0.15s ease;
+  flex-flow: column nowrap;
+  align-content: center;
+  justify-content: center;
+}
+
+.vamtamNavBtnPrev {
+  left: 20px;
+  top: 42%;
+  display: none !important; /* Hide left arrow */
+  visibility: hidden !important;
+}
+
+.vamtamNavBtnNext {
+  right: 20px;
+  top: 42%;
+  display: none !important; /* Hide right arrow */
+  visibility: hidden !important;
+}
+
+.vamtamNavBtn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  display: none !important; /* Hide disabled state too */
+  visibility: hidden !important;
+}
+
+.vamtamNavBtn i {
+  pointer-events: none;
+  text-align: center;
+  font-size: 16px;
+  font-weight: normal;
+  display: none !important; /* Hide arrow icons */
+  visibility: hidden !important;
+}
+
+/* ===== VAMTAM THEME ICONS ===== */
+.vamtamTheme {
+  font-family: 'theme-icons', Roboto, sans-serif !important;
+  speak: none;
+  font-style: normal;
+  font-weight: 50;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.vamtamThemePlus:before {
+  content: "\e905";
+}
+
+/* Fallback if theme-icons font doesn't load */
+.vamtamThemePlus:before {
+  content: "+";
+  font-family: Roboto, sans-serif;
+  font-size: 35px;
+  font-weight: 25;
+}
+
+.vamtamThemeArrowLeft:before {
+  content: "\e910";
+}
+
+.vamtamThemeArrowRight:before {
+  content: "\e90f";
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .projectsGridSection {
+    margin-top: 40px;
+    margin-bottom: 90px;
+  }
+  
+  .vamtamHasThemeWidgetStyles {
+    --vamtam-cols: 2;
+    --grid-column-gap: 20px;
+    --vamtam-col-hint: 10px;
+  }
+  
+  .vamtamHasNav:not(.vamtam-has-nav-on-mobile) .vamtamNav {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .projectsGridSection {
+    margin-top: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .vamtamHasThemeWidgetStyles {
+    --vamtam-cols: 1;
+    --grid-column-gap: 15px;
+    --vamtam-col-hint: 10%;
+  }
+  
+  .elementorPostThumbnail {
+    padding-bottom: calc(1.4 * 100%);
+  }
+  
+  .elementorContainer {
+    padding: 0 20px;
+  }
+}
+
+/* ===== PROJECT CARD STYLES ===== */
+.projectCard {
+  background: var(--color-bg-secondary);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px var(--color-shadow);
+}
+
+.projectCard:hover {
+  background: var(--color-bg-tertiary);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px var(--color-shadow-dark);
+}

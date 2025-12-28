@@ -1,0 +1,838 @@
+/* Header Styles - Exact Elementor Match */
+
+/* CSS Variables - Using direct values for CSS Modules compatibility */
+
+/* Header Container */
+.headerSection {
+  background-color: var(--color-white);
+  padding: 0 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  min-height: 80px;
+  box-shadow: 0 2px 10px var(--color-shadow);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  min-height: 80px;
+}
+/* Logo Section */
+.logoColumn {
+  flex: 0 0 auto;
+}
+
+.logoLink {
+  display: block;
+  text-decoration: none;
+}
+
+.logoImage {
+  width: 195px;
+  height: auto;
+  display: block;
+}
+
+/* Navigation Menu - FORCE HORIZONTAL */
+.elementorNavMenuMain {
+  flex: 1;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+.elementorNavMenu {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  justify-content: center;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 60px;
+  list-style: none !important;
+  list-style-type: none !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+.menuItem {
+  position: relative;
+  display: flex !important;
+  list-style: none !important;
+  list-style-type: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  float: none !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+.menuItem::before,
+.menuItem::after {
+  display: none !important;
+  content: none !important;
+}
+
+.elementorItem {
+  color: var(--color-text-secondary) !important;
+  text-decoration: none !important;
+  font-family: 'roboto' , 'sans-serif';
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  padding: 27px 0;
+  display: flex !important;
+  align-items: center;
+  transition: color 0.4s ease;
+  position: relative;
+  white-space: nowrap;
+  list-style: none !important;
+  float: none !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+.elementorItem:hover,
+.elementorItem.active {
+  color: var(--color-text-primary) !important;
+}
+
+.elementorItem:visited {
+  color: var(--color-text-primary) !important;
+}
+
+.elementorItem:active {
+  color: var(--color-text-primary) !important;
+}
+
+.elementorItem:focus {
+  color: var(--color-text-primary) !important;
+}
+
+.vamtamNavTextWrap {
+  display: flex;
+  align-items: center;
+}
+
+.vamtamNavText {
+  display: inline;
+  padding-bottom: 3px;
+  background-image: linear-gradient(var(--color-accent) 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+}
+
+.elementorItem:hover .vamtamNavText,
+.elementorItem.active .vamtamNavText {
+  background-size: 100% 1px;
+  background-position: 100% 100%;
+}
+
+/* Search Box Styles - Updated to match image exactly */
+.searchOverlay {
+  position: fixed;
+  top: 80px; /* Position below header */
+  left: 0;
+  width: 100%;
+  background-color: var(--color-white);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.searchContainer {
+  position: relative;
+  width: 60%;
+  max-width: 400px;
+}
+
+.searchForm {
+  width: 100%;
+}
+
+.searchInputContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 15px 60px 15px 15px;
+  font-size: 16px;
+  border: 1px solid var(--color-gray-200);
+  background-color: var(--color-white);
+  color: var(--color-gray-700);
+  border-radius: 4px;
+  outline: none;
+  font-family: 'Roboto', sans-serif;
+}
+
+.searchInput::placeholder {
+  color: var(--color-gray-400);
+}
+
+.searchSubmit {
+  position: absolute;
+  right: 5px;
+  background: var(--color-black);
+  border: none;
+  color: var(--color-white);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 3px;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.searchSubmit:hover {
+  background-color: var(--color-accent);
+}
+
+.closeButton {
+  position: absolute;
+  top: 50%;
+  right: -510px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #666666;
+  font-size: 64px;
+  font-weight: 100;
+  cursor: pointer;
+  padding: 8px;
+  line-height: 1;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeButton::before {
+  content: '';
+  width: 2px;
+  height: 40px;
+  background-color: currentColor;
+  position: absolute;
+  transform: rotate(45deg);
+}
+
+.closeButton::after {
+  content: '';
+  width: 2px;
+  height: 40px;
+  background-color: currentColor;
+  position: absolute;
+  transform: rotate(-45deg);
+}
+
+.closeButton span {
+  display: none;
+}
+
+.closeButton:hover {
+  color: #fa7529;
+  background: none;
+}
+
+
+
+/* Elementor Widget Styles - Exact Match */
+.elementorWidgetWrap {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.elementorWidget {
+  width: auto;
+  max-width: auto;
+}
+
+.elementorWidgetContainer {
+  margin: 0px 20px 0px 0px;
+  padding: 1px 20px 0px 0px;
+  border-style: solid;
+  border-width: 0px 1px 0px 0px;
+  border-color: #e0e0e0;
+}
+
+.elementorIconWrapper {
+  text-align: right;
+}
+
+.elementorIcon {
+  color: var(--color-text-tertiary);
+  display: inline-block;
+  font-size: 20px;
+  margin-top: 5px;
+  line-height: 1;
+  text-align: center;
+  transition: all 0.3s;
+  text-decoration: none;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.elementorIcon:hover {
+  color: var(--color-text-primary) !important;
+  transform: scale(1.5);
+}
+
+.elementorIcon:visited {
+  color: var(--color-text-tertiary) !important;
+}
+
+.elementorIcon:active {
+  color: var(--color-text-tertiary) !important;
+}
+
+.elementorIcon:focus {
+  color: var(--color-text-tertiary) !important;
+}
+
+.elementorIcon i {
+  display: block;
+  height: 1em;
+  position: relative;
+  width: 1em;
+  font-size: 24px;
+  transform: scale(1.5);
+}
+
+.elementorIcon i:before {
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+/* Get in Touch Button Widget */
+.elementorWidgetButton {
+  width: auto;
+  max-width: auto;
+}
+
+.elementorButtonWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.elementorButton {
+  background-color: transparent;
+  font-family: "Archivo", Sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-style: normal;
+  line-height: 1em;
+  letter-spacing: 0.5px;
+  color: var(--color-text-primary);
+  border-style: solid;
+  border-width: 0px 0px 0px 0px;
+  border-radius: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;
+  text-decoration: none;
+  transition: all 0.3s;
+  display: inline-block;
+}
+
+.elementorButton:hover {
+  color: var(--color-text-primary) !important;
+}
+
+.elementorButton:visited {
+  color: var(--color-text-primary) !important;
+}
+
+.elementorButton:active {
+  color: var(--color-text-primary) !important;
+}
+
+.elementorButton:focus {
+  color: var(--color-text-primary) !important;
+}
+
+.elementorButtonContentWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 9px;
+  justify-content: center;
+  align-items: center;
+}
+
+.elementorButtonIcon {
+  align-items: center;
+  display: flex;
+  color: var(--color-text-primary);
+}
+
+.elementorButtonIcon i {
+  font-size: 18px;
+}
+
+.elementorButtonText {
+  display: inline-block;
+}
+
+.vamtamBtnText {
+  display: inline-block;
+  position: relative;
+  padding-bottom: 0;
+  background-image: none;
+}
+
+.vamtamBtnText::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: auto;
+  bottom: -2px;
+  height: 1px;
+  width: 0;
+  background-color: #000000; /* black underline */
+  transition: width 0.25s ease;
+}
+
+.elementorButton:hover .vamtamBtnText::after {
+  width: 100%;
+}
+
+/* Mobile Hamburger Menu - Only visible on small screens */
+.mobileHamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+}
+
+.hamburgerLine {
+  width: 20px;
+  height: 2px;
+  background-color: var(--color-text-primary);
+  border-radius: 1px;
+  transition: all 0.3s ease;
+}
+
+.hamburgerLine:first-child {
+  width: 24px;
+}
+
+/* Menu Drawer Icon - Like in the image */
+.menuDrawerIcon {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  flex-direction: column;
+  gap: 3px;
+  align-items: center;
+  justify-content: center;
+}
+
+.drawerLine {
+  width: 20px;
+  height: 2px;
+  background-color: var(--color-text-primary);
+  border-radius: 1px;
+  transition: all 0.3s ease;
+}
+
+.drawerLine:first-child {
+  width: 24px;
+}
+
+/* Mobile Menu Overlay */
+.mobileMenuOverlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-bg-dark);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobileMenuContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.closeMobileMenu {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: none;
+  border: none;
+  color: var(--color-white);
+  font-size: 40px;
+  cursor: pointer;
+  padding: 10px;
+  line-height: 1;
+  transition: color 0.3s ease;
+}
+
+.closeMobileMenu:hover {
+  color: var(--color-gray-300);
+}
+
+.mobileNav {
+  width: 100%;
+  max-width: 400px;
+}
+
+.mobileNavList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.mobileNavItem {
+  width: 100%;
+  text-align: center;
+}
+
+.mobileNavLink {
+  background: none;
+  border: none;
+  color: var(--color-white);
+  font-family: 'Arial', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  padding: 15px 20px;
+  width: 100%;
+  transition: all 0.3s ease;
+  position: relative;
+  text-decoration: none;
+  display: block;
+}
+
+.mobileNavLink:hover {
+  color: var(--color-gray-300);
+}
+
+.mobileNavLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-white);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.mobileNavLink:hover::after {
+  width: 80%;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) and (min-width: 768px) {
+  /* Remove purple color on tablet navigation buttons */
+  .elementorItem:focus {
+    color: var(--color-text-secondary) !important;
+    outline: none !important;
+    background: none !important;
+  }
+  
+  .elementorItem:active {
+    color: var(--color-text-secondary) !important;
+    background: none !important;
+  }
+  
+  .elementorItem:visited {
+    color: var(--color-text-secondary) !important;
+    background: none !important;
+  }
+  
+  .elementorItem:hover {
+    color: var(--color-text-secondary) !important;
+    background: none !important;
+  }
+  
+  .elementorItem.active {
+    color: var(--color-text-secondary) !important;
+    background: none !important;
+  }
+  
+  /* Remove any browser default focus styles */
+  .elementorItem:focus-visible {
+    outline: none !important;
+    background: none !important;
+    color: var(--color-text-secondary) !important;
+  }
+  
+  /* Override all possible states */
+  .elementorItem,
+  .elementorItem:link,
+  .elementorItem:visited,
+  .elementorItem:hover,
+  .elementorItem:active,
+  .elementorItem:focus,
+  .elementorItem:focus-visible {
+    color: var(--color-text-secondary) !important;
+    background: transparent !important;
+    outline: none !important;
+    text-decoration: none !important;
+  }
+  
+  /* Remove any text selection color */
+  .elementorItem::selection {
+    background: transparent !important;
+    color: var(--color-text-secondary) !important;
+  }
+  
+  /* Remove tap highlight color - WebKit browsers */
+  .elementorItem {
+    -webkit-tap-highlight-color: transparent !important;
+    -webkit-touch-callout: none !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    user-select: none !important;
+  }
+  
+  /* Remove tap highlight from parent container */
+  .elementorNavMenu {
+    -webkit-tap-highlight-color: transparent !important;
+  }
+  
+  /* Remove tap highlight from color sidebar icon */
+  .colorSidebarIcon {
+    -webkit-tap-highlight-color: transparent !important;
+    -webkit-touch-callout: none !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    user-select: none !important;
+  }
+  
+  .colorSidebarIcon:active,
+  .colorSidebarIcon:focus,
+  .colorSidebarIcon:hover {
+    -webkit-tap-highlight-color: transparent !important;
+    background: var(--color-primary) !important;
+    color: white !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+  
+  .elementorNavMenu {
+    gap: 30px;
+  }
+  
+  .elementorItem {
+    font-size: 13px;
+    padding: 20px 0;
+  }
+  
+  .searchOverlay {
+    top: 80px;
+    padding: 30px 20px;
+  }
+  
+  .searchContainer {
+    max-width: 600px;
+  }
+  
+  .searchInput {
+    padding: 20px 70px 20px 25px;
+    font-size: 18px;
+  }
+}
+
+/* ColorSidebar Icon Responsive Behavior */
+.desktopIcon {
+  display: block;
+}
+
+.mobileIcon {
+  display: none;
+}
+
+/* Desktop ColorSidebar Icon */
+.colorSidebarIcon {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10000;
+  background: var(--color-primary);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  border: 2px solid white;
+}
+
+/* Desktop: Show palette icon */
+.desktopIcon {
+  font-size: 24px;
+  display: block;
+}
+
+/* Mobile: Hide hamburger icon on desktop */
+.mobileIcon {
+  display: none;
+}
+
+/* Mobile Responsive - Like the image */
+@media (max-width: 768px) {
+  /* Show the ColorSidebar but style it as menu drawer */
+  .colorSidebarIcon {
+    background: transparent !important;
+    box-shadow: none !important;
+    width: auto !important;
+    height: auto !important;
+    border-radius: 0 !important;
+    padding: 8px !important;
+    position: fixed !important;
+    top: 30px !important;
+    right: 20px !important;
+    z-index: 10000 !important;
+    display: flex !important;
+    border: none !important;
+  }
+  
+  /* Hide desktop icon on mobile */
+  .desktopIcon {
+    display: none !important;
+  }
+  
+  /* Show mobile icon on mobile */
+  .mobileIcon {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  
+  /* Style the mobile menu lines like the image */
+  .mobileIcon > div {
+    background-color: #000000 !important;
+    width: 20px !important;
+    height: 2px !important;
+    border-radius: 1px !important;
+    display: block !important;
+  }
+  
+  .mobileIcon > div:first-child {
+    width: 24px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .headerSection {
+    padding: 0 15px;
+  }
+  
+  .elementorNavMenuMain {
+    display: none !important; /* Hide navigation on mobile */
+  }
+  
+  .elementorWidgetWrap {
+    display: none !important; /* Hide search and button on mobile */
+  }
+  
+  .mobileHamburger {
+    display: none; /* Hide hamburger on mobile */
+  }
+  
+  .menuDrawerIcon {
+    display: flex; /* Show menu drawer icon on mobile */
+  }
+  
+  .mobileMenuOverlay {
+    display: flex; /* Show mobile menu when open */
+  }
+  
+  .logoImage {
+    width: 150px;
+  }
+  
+  .searchOverlay {
+    top: 70px;
+    padding: 25px 15px;
+    min-height: 180px;
+  }
+  
+  .searchContainer {
+    max-width: 100%;
+  }
+  
+  .searchInput {
+    padding: 18px 60px 18px 20px;
+    font-size: 16px;
+  }
+  
+  .searchSubmit {
+    padding: 10px 12px;
+    right: 10px;
+  }
+  
+  .closeButton {
+    top: -15px;
+    right: 0;
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+  }
+  
+  .searchResults {
+    margin-top: 15px;
+    padding: 15px;
+  }
+}

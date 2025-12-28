@@ -1,0 +1,748 @@
+/* ===== OUR WAY SECTION ===== */
+.elementorSection {
+  position: relative;
+  margin-top: 0px;
+  margin-bottom: 140px;
+  padding: 30px;
+}
+
+.elementorTopSection {
+  position: relative;
+}
+
+.elementorSectionBoxed {
+  position: relative;
+}
+
+.elementorSectionHeightDefault {
+  position: relative;
+}
+
+.elementorContainer {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  max-width: 1280px;
+}
+
+.elementorColumnGapNo {
+  gap: 0;
+}
+
+.elementorColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorCol50 {
+  width: 50%;
+}
+
+.elementorTopColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorWidgetWrap {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.elementorElementPopulated {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.elementorElement {
+  position: relative;
+  width: 100%;
+}
+
+.elementorWidget {
+  position: relative;
+}
+
+.elementorWidgetContainer {
+  position: relative;
+  width: 100%;
+}
+
+/* ===== IMAGE WIDGET STYLES ===== */
+.elementorWidgetImage {
+  text-align: center;
+  position: relative;
+}
+
+.elementorWidgetImage img {
+  display: inline-block;
+  vertical-align: middle;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  height: auto;
+  max-width: 100%;
+}
+
+/* ===== LEFT COLUMN SPECIFIC STYLES ===== */
+.elementorCol50:first-child .elementorWidgetImage:first-child img {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.elementorCol50:first-child .elementorWidgetImage:last-child img {
+  margin-right: auto;
+  margin-left: 0;
+  margin-top: 0px;
+  position: absolute;
+  bottom: -20px;
+  left: -60px;
+  z-index: 2;
+}
+
+/* ===== RIGHT COLUMN SPECIFIC STYLES ===== */
+.elementorCol50:last-child .elementorWidgetWrap {
+  padding-left: 5%;
+  padding-top: 20px;
+}
+
+/* ===== MOTION EFFECTS ===== */
+.elementorMotionEffectsParent {
+  position: relative;
+}
+
+.elementorMotionEffectsElement {
+  transition-duration: 1s;
+  transition-property: transform, opacity;
+  transition-timing-function: cubic-bezier(0, .33, .07, 1.03);
+  transform-origin: center center;
+}
+
+/* ===== ICON BOX WIDGET STYLES ===== */
+.elementorWidgetIconBox {
+  width: auto;
+  max-width: auto;
+  --icon-box-icon-margin: 21px;
+}
+
+.elementorPositionRight .elementorIconBoxWrapper {
+  flex-direction: row-reverse;
+  gap: var(--icon-box-icon-margin, 21px);
+  text-align: end;
+  align-items: center;
+  display: flex;
+  align-items: baseline;
+}
+
+.elementorPositionRight .elementorIconBoxWrapper {
+  text-align: left;
+}
+
+.elementorPositionRight .elementorIconBoxTitle {
+  margin-block-end: 10px;
+}
+
+.elementorPositionRight.elementorViewDefault .elementorIcon {
+  width: 60px;
+  margin-top: -3px;
+  height: 1px;
+  background-color: var(--color-accent);
+  display: inline-block;
+  margin-left: -10px;
+  position: relative;
+  vertical-align: middle;
+}
+
+/* Hide the text character inside the icon to show only the background line */
+.elementorPositionRight.elementorViewDefault .elementorIcon i {
+  display: none;
+}
+
+/* Hide the second smaller line - multiple approaches */
+.elementorPositionRight.elementorViewDefault .elementorIcon:after,
+.elementorPositionRight.elementorViewDefault .elementorIcon:before,
+.elementorPositionRight .elementorIcon:after,
+.elementorPositionRight .elementorIcon:before {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+  height: 0 !important;
+  width: 0 !important;
+}
+
+/* Also hide any additional lines that might be created */
+.elementorPositionRight .elementorIconBoxIcon:after,
+.elementorPositionRight .elementorIconBoxIcon:before {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+  height: 0 !important;
+  width: 0 !important;
+}
+
+.elementorPositionRight .elementorIcon {
+  font-size: 30px;
+}
+
+.elementorPositionRight .elementorIconBoxTitle {
+  line-height: 0.1em;
+}
+
+.elementorWidgetWidthAuto {
+  width: auto;
+  max-width: auto;
+}
+
+.elementorMobilePositionRight {
+  /* Mobile positioning styles */
+}
+
+.elementorIconBoxWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--icon-box-icon-margin, 21px);
+  text-align: center;
+}
+
+.elementorIconBoxIcon {
+  display: inline-block;
+  flex: 0 0 auto;
+  line-height: 0;
+}
+
+.elementorIcon {
+  color: var(--color-accent);
+  display: inline-block;
+  font-size: 30px;
+  line-height: 1;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.elementorIcon i {
+  display: block;
+  height: 1em;
+  position: relative;
+  width: 1em;
+}
+
+.elementorIconBoxContent {
+  flex-grow: 1;
+  width: 100%;
+}
+
+.elementorIconBoxTitle {
+  color: var(--color-text-primary);
+  font-family: 'roboto', 'Poppins', Sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  text-transform: var(--e-global-typography-vamtam_h5-text-transform, none);
+  font-style: var(--e-global-typography-vamtam_h5-font-style, normal);
+  line-height: var(--e-global-typography-vamtam_h5-line-height, 0.1em);
+  letter-spacing: var(--e-global-typography-vamtam_h5-letter-spacing, 0px);
+  word-spacing: var(--e-global-typography-vamtam_h5-word-spacing, 0px);
+  margin: 0 0 10px 0;
+}
+
+/* ===== HEADING WIDGET STYLES ===== */
+.elementorWidgetHeading .elementorHeadingTitle {
+  color: var(--color-text-primary);
+  font-family: 'Roboto', Sans-serif;
+  font-size: 65px;
+  font-weight: 400;
+  text-transform: var(--e-global-typography-vamtam_h2-text-transform, none);
+  font-style: roboto, normal;
+  line-height: var(--e-global-typography-vamtam_h2-line-height, 1);
+  letter-spacing: var(--e-global-typography-vamtam_h2-letter-spacing, 0.6px);
+  word-spacing: var(--e-global-typography-vamtam_h2-word-spacing, 0px);
+  margin: 0 0 15px 0;
+}
+
+.elementorWidgetHeading .elementorWidgetContainer {
+  margin: 0px 0px 15px 0px;
+}
+
+.elementorSizeDefault {
+  font-size: 36px;
+}
+
+/* ===== TEXT EDITOR WIDGET STYLES ===== */
+.elementorWidgetTextEditor {
+  margin-bottom: 0;
+}
+
+.elementorWidgetTextEditor .elementorWidgetContainer {
+  margin: 0% 15% 0% 0%;
+}
+
+.elementorWidgetTextEditor p {
+  width: 70%;
+  letter-spacing: 0.5px;
+  margin: 0 0 1em 0;
+  color: var(--color-text-primary);
+  font-family: 'Roboto', Sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.elementorWidgetTextEditor p:empty {
+  display: none;
+}
+
+/* ===== ANIMATION CLASSES ===== */
+.animated {
+  animation-duration: 1.25s;
+}
+
+.slideInUp {
+  animation-name: slideInUp;
+}
+
+.fadeIn {
+  animation-name: fadeIn;
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translate3d(0, 100%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    animation: none;
+  }
+}
+
+/* ===== CRITICAL IMAGE POSITIONING STYLES ===== */
+.elementorSection .elementorContainer .elementorColumn:first-child {
+  width: 39.3%;
+  padding-left: 15.8%;
+  padding-right: 0%;
+  position: relative;
+}
+
+/* Bottom Image - Positioned to the right */
+.elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:first-child {
+  text-align: right;
+  margin-bottom: 0;
+}
+
+.elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:first-child img {
+  width: 262px;
+  height: auto;
+  display: block;
+  margin-left: auto;
+}
+
+/* Top Image - Overlapping, positioned to the left */
+.elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:last-child {
+  text-align: left;
+  margin-top: 0px;
+  position: absolute;
+  bottom: -20px;
+  left: -80px;
+  z-index: 2;
+  margin-bottom: 0;
+}
+
+.elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:last-child img {
+  width: 280px;
+  height: auto;
+  display: block;
+  margin-right: auto;
+}
+
+/* Right Column */
+.elementorSection .elementorContainer .elementorColumn:last-child {
+  width: 60.7%;
+  padding-left: 5%;
+  padding-right: 0%;
+  margin-top: 20px;
+}
+
+.elementorSection .elementorContainer .elementorColumn:last-child .elementorWidgetIconBox {
+  margin-top: -10px;
+  margin-bottom: 15px;
+}
+
+.elementorSection .elementorContainer .elementorColumn:last-child .elementorWidgetHeading {
+  margin-bottom: 15px;
+}
+
+.elementorSection .elementorContainer .elementorColumn:last-child .elementorWidgetTextEditor {
+  margin-right: 15%;
+}
+
+/* ===== BUTTON WIDGET STYLES ===== */
+.elementorWidgetButton {
+  margin-top: 15px;
+}
+
+.elementorButtonWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  justify-content: flex-start;
+}
+
+.elementorButton {
+  background-color: var(--color-white);
+  border-radius: 0px;
+  color: var(--color-black);
+  display: inline-block;
+  font-size: 11px;
+  line-height: 1;
+  padding: 18px 24px;
+  text-align: left;
+  transition: all 0.3s;
+  text-decoration: none;
+  border: 2px solid var(--color-black);
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.elementorButton:hover,
+.elementorButton:focus,
+.elementorButton:visited {
+  color: var(--color-white);
+  border: 2px solid var(--color-black);
+  background-color: black;
+}
+
+.elementorButtonContentWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  justify-content: flex-start;
+}
+
+.elementorButtonText {
+  display: inline-block;
+}
+
+.vamtamBtnText {
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(var(--color-text-primary) 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+.elementorButton:hover .vamtamBtnText {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.elementorButton:not(:hover):not(.hovered) .vamtamBtnText {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+.elementorSizeSm {
+  font-size: 11px;
+  padding: 18px 24px;
+}
+
+/* ===== VAMTAM THEME STYLES ===== */
+.vamtamHasThemeWidgetStyles {
+  /* Additional theme-specific styles */
+}
+
+.vamtamHasUnderlineAnim {
+  /* Underline animation styles */
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .elementorSection {
+    margin-bottom: 90px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child {
+    width: 45%;
+    padding-left: 0%;
+    padding-right: 0%;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:first-child img {
+    width: 221px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:last-child {
+    margin-top: -180px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:last-child img {
+    width: 228px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child {
+    width: 55%;
+    padding-left: 0%;
+    padding-right: 0%;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child .elementorWidgetHeading {
+    margin-bottom: 0px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child .elementorWidgetTextEditor {
+    margin-right: 0%;
+  }
+  
+  .elementorSection .elementorContainer {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementorSection {
+    margin-bottom: 0px;
+    padding: 0 20px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child {
+    width: 100%;
+    padding-left: 0%;
+    padding-right: 0%;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:first-child img {
+    width: 100%;
+    max-width: 300px;
+    margin-left: 30px;
+    display: block;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:last-child {
+    margin-top: -20%;
+    left: 10px;
+    position: absolute;
+    bottom: 20px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:last-child img {
+    width: 100%;
+    max-width: 250px;
+    height: 280px;
+    object-fit: cover;
+    margin: 0 auto;
+    display: block;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child {
+    width: 100%;
+    padding-left: 0%;
+    padding-right: 0%;
+    margin-top: 25px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child .elementorWidgetIconBox {
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child .elementorWidgetIconBox .elementorIconBoxTitle {
+    line-height: 0.3em;
+  }
+  
+  .elementorPositionRight .elementorIconBoxWrapper {
+    flex-direction: row-reverse;
+    gap: var(--icon-box-icon-margin, 21px);
+    text-align: end;
+  }
+  
+  .elementorPositionRight .elementorIconBoxIcon {
+    flex-direction: column;
+  }
+  
+  /* ===== SUSTAINABILITY SECTION MOBILE STYLES ===== */
+  .elementorWidgetHeading .elementorHeadingTitle {
+    font-size: 42px;
+    margin-bottom: 20px;
+  }
+  
+  .elementorWidgetTextEditor {
+    margin-right: 0% !important;
+  }
+  
+  .elementorWidgetTextEditor p {
+    width: 100% !important;
+    text-align: left;
+  }
+  
+  .elementorButtonWrapper {
+    margin-bottom: 40px !important;
+  }
+  
+  .elementorButton {
+    margin-bottom: 30px !important;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child {
+    padding-left: 0px;
+    padding-right: 20px;
+    margin-top: 40px;
+    margin-left: -10px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child {
+    margin-top: 40px;
+  }
+  
+  .elementorSection {
+    padding: 0 10px;
+  }
+}
+
+@media (min-width: 768px) {
+  .elementorSection .elementorContainer .elementorColumn:first-child {
+    width: 39.3%;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child {
+    width: 60.7%;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  .elementorSection .elementorContainer .elementorColumn:first-child {
+    width: 45%;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:last-child {
+    width: 55%;
+  }
+  
+  /* Add left spacing for tablet view */
+  .elementorSection .elementorContainer .elementorColumn:last-child {
+    padding-left: 40px;
+  }
+  
+  /* Move left image closer to the right image */
+  .elementorSection .elementorContainer .elementorColumn:first-child {
+    padding-left: 16%;
+    padding-right: 0%;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:first-child img {
+    width: 200px;
+    margin-left: auto;
+    margin-right: 20px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:last-child {
+    left: -40px;
+    bottom: -10px;
+  }
+  
+  .elementorSection .elementorContainer .elementorColumn:first-child .elementorWidgetImage:last-child img {
+    width: 220px;
+  }
+  
+  .elementorWidgetHeading .elementorHeadingTitle {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .elementorWidgetTextEditor p {
+    width: 100%;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  
+  .elementorWidgetTextEditor .elementorWidgetContainer {
+    margin: 0% 0% 0% 0%;
+  }
+  
+  .elementorButtonWrapper {
+    margin-top: 25px;
+  }
+  
+  .elementorButton {
+    padding: 16px 22px;
+    font-size: 10px;
+  }
+}
+
+/* ===== RESPONSIVE IMAGE POSITIONING ===== */
+@media (max-width: 1024px) {
+  .elementorWidgetImage img[src*="GettyImages-1324029466"] {
+    width: 221px !important;
+  }
+  
+  .elementorWidgetImage img[src*="GettyImages-1163679905"] {
+    width: 228px !important;
+    margin-top: -180px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementorWidgetImage img[src*="GettyImages-1324029466"] {
+    width: 70% !important;
+  }
+  
+  .elementorWidgetImage img[src*="GettyImages-1163679905"] {
+    width: 80% !important;
+    margin-top: -69% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .elementorSection {
+    margin-bottom: 0px;
+    padding: 0 15px;
+  }
+  
+  .elementorWidgetHeading .elementorHeadingTitle {
+    font-size: 36px;
+    margin-bottom: 15px;
+  }
+  
+  .elementorWidgetTextEditor p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  .elementorButtonWrapper {
+    margin-bottom: 50px !important;
+  }
+  
+  .elementorButton {
+    margin-bottom: 40px !important;
+    padding: 15px 20px !important;
+    font-size: 10px !important;
+  }
+}
+
+.elementorPositionRight .elementorWidgetContainer {
+  margin: -10px 0px 15px 0px;
+}

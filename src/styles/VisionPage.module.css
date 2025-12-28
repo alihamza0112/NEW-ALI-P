@@ -1,0 +1,351 @@
+/* ===== VISION PAGE ===== */
+
+/* Background Image Section */
+
+/* Our Vision Statement Section */
+.ourVisionSection {
+  background-color: #F3F4F6;
+  margin-top: 0;
+  height: 76vh;
+  margin-bottom: 140px;
+  padding: 105px 30px;
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+
+.ourVisionContainer {
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 40px;
+}
+
+.ourVisionSection .iconBoxWrapper {
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  animation-delay: 0ms;
+}
+
+.ourVisionSection .iconBoxWrapper:after {
+  content: "";
+  position: absolute;
+  right: -50px;
+  top: 50%;
+  width: 40px;
+  height: 1px;
+  background-color: #FF6B00;
+}
+
+.ourVisionSection .icon {
+  font-size: 18px;
+  color: #FF6B00;
+}
+
+.ourVisionSection .iconBoxTitle {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  margin: 0;
+}
+
+.visionStatement {
+  color: #000000;
+  font-family: 'Roboto', sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 1.2;
+  max-width: 900px;
+  margin: 0;
+  text-align: left;
+  animation-delay: 300ms;
+}
+
+@media (max-width: 1024px) {
+  .ourVisionSection {
+    margin-bottom: 100px;
+    padding: 100px 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ourVisionSection {
+    margin-bottom: 60px;
+    padding: 55px 20px;
+  }
+
+  .ourVisionSection .icon {
+    font-size: 26px;
+  }
+
+  .ourVisionSection .iconBoxWrapper {
+    margin-bottom: 5px;
+  }
+}
+
+/* Background Image Section */
+.backgroundSection {
+  position: relative;
+  width: 100%;
+  min-height: 60vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Motion Effects Layer */
+.motionEffectsContainer {
+  height: 100%;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  transform-origin: center center;
+}
+
+.motionEffectsLayer {
+  background-image: url("https://konstruktion.vamtam.com/wp-content/uploads/2022/11/pexels-geraldine-tay-1619660.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  --scale: 1.10256;
+  transform: scale(var(--scale));
+  transition-duration: 1s;
+  transition-property: transform, opacity;
+  transition-timing-function: cubic-bezier(0, 0.33, 0.07, 1.03);
+}
+
+/* Vision Section */
+.visionSection {
+  margin-top: 50px;
+  margin-bottom: 55px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  position: relative;
+  gap: 100px;
+}
+
+/* Left Column */
+.leftColumn {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Icon Box */
+.iconBoxWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: auto;
+  max-width: 100%;
+  margin: 0 0 20px 0;
+  position: relative;
+}
+
+.iconBoxWrapper:after {
+  content: "";
+  position: absolute;
+  right: -70px;
+  top: 50%;
+  width: 60px;
+  height: 1px;
+  background-color: #FF6B00;
+}
+
+.iconBoxIcon {
+  display: inline-flex;
+  flex: 0 0 auto;
+}
+
+.icon {
+  color: #FF6B00;
+  font-size: 18px;
+  line-height: 1;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.icon {
+  display: none;
+}
+
+.iconBoxContent {
+  flex-grow: 1;
+  width: 100%;
+}
+
+.iconBoxTitle {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  text-align: left;
+  margin: 0;
+}
+
+/* Vision Title */
+.visionTitle {
+  color: #000000;
+  font-family: 'Roboto', sans-serif;
+  font-size: 80px;
+  font-weight: 400;
+  line-height: 1;
+  margin: 0;
+  margin-top: -10px;
+}
+
+/* Right Column */
+.rightColumn {
+  width: 50%;
+  padding-top: 100px;
+}
+
+.rightColumn p {
+  margin-top: -40px;
+  color: #000000;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 800px;
+}
+
+/* Animations */
+.slideInUp {
+  animation: slideInUp 1.25s;
+}
+
+.fadeIn {
+  animation: fadeIn 1.25s;
+  animation-delay: 500ms;
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translate3d(0,100%,0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0,0,0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Full Width Image Section */
+.fullWidthImageSection {
+  position: relative;
+  margin: 0 0 140px 0;
+  padding: 0 30px;
+}
+
+.fullWidthImageSection > .imageContainer {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  max-width: 1280px;
+}
+
+.imageColumn {
+  width: 100%;
+  min-height: 60vh;
+  display: flex;
+  position: relative;
+}
+
+.imageWrapper {
+  width: 100%;
+  background-image: url("https://konstruktion.vamtam.com/wp-content/uploads/2022/11/pexels-tima-miroshnichenko-5439166.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@media (max-width: 1024px) {
+  .fullWidthImageSection {
+    margin-bottom: 100px;
+  }
+  
+  .imageColumn {
+    min-height: 40vh;
+  }
+}
+
+@media (max-width: 767px) {
+  .fullWidthImageSection {
+    margin-bottom: 60px;
+    padding: 0 20px;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .visionSection {
+    margin-top: 20px;
+    margin-bottom: 25px;
+  }
+
+  .iconBoxWrapper {
+    margin: 0 0 5px 0;
+  }
+
+  .icon {
+    font-size: 26px;
+  }
+
+  .rightColumn {
+    padding-top: 0;
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 767px) {
+  .visionSection {
+    margin-top: 30px;
+    margin-bottom: 25px;
+    padding: 0 20px;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .leftColumn,
+  .rightColumn {
+    width: 100%;
+  }
+
+  .iconBoxWrapper {
+    margin: 0 0 5px 0;
+  }
+
+  .icon {
+    font-size: 26px;
+  }
+}

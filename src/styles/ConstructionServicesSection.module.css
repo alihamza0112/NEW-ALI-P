@@ -1,0 +1,141 @@
+/* ===== CONSTRUCTION SERVICES SECTION ===== */
+.constructionServicesSection {
+  position: relative;
+  margin-top: 130px;
+  margin-bottom: 130px;
+  padding: 0 30px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.contentWrapper {
+  display: flex;
+  gap: 0;
+  align-items: center;
+}
+
+.leftColumn {
+  width: 50%;
+  padding-right: 20%;
+}
+
+.rightColumn {
+  width: 50%;
+}
+
+.textContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.heading {
+  font-family: 'Roboto', Arial, sans-serif;
+  width: 500px;
+  font-size: 60px;
+  font-weight: 400;
+  color: #000000;
+  line-height: 1.2;
+  letter-spacing: normal;
+  margin: 0;
+  padding: 0;
+}
+
+.description {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #000000;
+  line-height: 1.7;
+  letter-spacing: 0.5px;
+  margin-top: 20px;
+  padding: 0;
+  width: 550px;
+}
+
+.imageWrapper {
+  text-align: center;
+}
+
+.constructionImage {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 100%;
+  height: auto;
+  width: 100%;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .constructionServicesSection {
+    margin-top: 60px;
+    margin-bottom: 40px;
+  }
+  
+  .leftColumn {
+    padding-right: 10%;
+  }
+  
+  .heading {
+    font-size: 48px;
+    width: 400px;
+  }
+  
+  .description {
+    font-size: 15px;
+    width: 450px;
+  }
+}
+
+@media (max-width: 767px) {
+  .constructionServicesSection {
+    margin-top: 30px;
+    margin-bottom: 25px;
+    padding: 0 20px;
+  }
+  
+  .contentWrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .leftColumn {
+    width: 100%;
+    padding-right: 0;
+  }
+  
+  .rightColumn {
+    width: 100%;
+  }
+  
+  .heading {
+    font-size: 40px;
+    width: 350px;
+  }
+  
+  .description {
+    font-size: 14px;
+    width: 400px;
+  }
+  
+  .textContent {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 34px;
+    width: 250px;
+  }
+  
+  .description {
+    font-size: 13px;
+    width: 350px;
+  }
+}

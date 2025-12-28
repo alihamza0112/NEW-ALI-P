@@ -1,0 +1,247 @@
+/* ===== SERVICE PAGE SECTION ===== */
+.servicePageSection {
+  position: relative;
+  background-color: var(--color-white);
+  padding: 80px 30px;
+  min-height: 60vh;
+  display: flex;
+  align-items: flex-start;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.serviceContent {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.leftColumn {
+  flex: 1;
+}
+
+.rightColumn {
+  flex: 1;
+  padding-top: 50px;
+}
+
+.serviceHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.servicesTitle {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.servicesText {
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  text-transform: none;
+  line-height: 1.2;
+  letter-spacing: normal;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUpFade 0.8s ease-out 0.1s forwards;
+}
+
+.orangeLine {
+  width: 60px;
+  height: 1px;
+  margin-left: -10px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUpFade 0.8s ease-out 0.2s forwards;
+}
+
+.constructionHeading {
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 80px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  text-transform: none;
+  line-height: 1.1;
+  letter-spacing: normal;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUpFade 0.8s ease-out 0.4s forwards;
+}
+
+.descriptionText {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  letter-spacing: 0.7px;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUpFade 0.8s ease-out 0.3s forwards;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== SCROLL TRIGGERED ANIMATION ===== */
+.descriptionText.animate {
+  animation: slideUpFade 0.8s ease-out forwards;
+}
+
+/* ===== BACKGROUND IMAGE SECTION ===== */
+.backgroundImageSection {
+  position: relative;
+  width: 100%;
+  min-height: 60vh;
+  background-image: url("https://konstruktion.vamtam.com/wp-content/uploads/2022/10/pexels-photomix-company-224924.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  z-index: 200;
+  margin-top: -150px;
+}
+
+.backgroundContainer {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  min-height: 60vh;
+  align-items: center;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .constructionHeading {
+    font-size: 65px;
+  }
+  
+  .servicesText {
+    font-size: 20px;
+  }
+  
+  .descriptionText {
+    font-size: 18px;
+  }
+  
+  .servicePageSection {
+    padding: 60px 30px 20px 30px;
+  }
+  
+  .serviceContent {
+    gap: 60px;
+  }
+  
+  .rightColumn {
+    padding-top: 0;
+  }
+  
+  .backgroundImageSection {
+    min-height: 40vh;
+    margin-top: -80px;
+  }
+  
+  .backgroundContainer {
+    min-height: 40vh;
+  }
+}
+
+@media (max-width: 767px) {
+  .serviceContent {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .constructionHeading {
+    font-size: 52px;
+  }
+  
+  .servicesText {
+    font-size: 18px;
+  }
+  
+  .orangeLine {
+    width: 50px;
+  }
+  
+  .servicesTitle {
+    gap: 15px;
+  }
+  
+  .servicePageSection {
+    padding: 50px 20px 20px 20px;
+  }
+  
+  .rightColumn {
+    padding-top: 0;
+  }
+  
+  .descriptionText {
+    font-size: 17px;
+  }
+  
+  .backgroundImageSection {
+    min-height: 40vh;
+    padding: 0 20px;
+    margin-top: 30px;
+  }
+  
+  .backgroundContainer {
+    min-height: 30vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .constructionHeading {
+    font-size: 40px;
+  }
+  
+  .servicesText {
+    font-size: 16px;
+  }
+  
+  .orangeLine {
+    width: 40px;
+  }
+  
+  .servicesTitle {
+    gap: 12px;
+  }
+  
+  .servicePageSection {
+    padding: 40px 15px 20px 15px;
+  }
+  
+  .descriptionText {
+    font-size: 15px;
+  }
+  
+  .backgroundImageSection {
+    margin-top: 1px;
+  }
+}

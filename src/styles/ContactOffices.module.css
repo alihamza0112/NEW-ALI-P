@@ -1,0 +1,154 @@
+.officesSection {
+  padding: 0 30px;
+  margin-bottom: 100px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.officesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 60px;
+}
+
+.officeCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.officeHeader {
+  margin-bottom: 20px;
+}
+
+.officeName {
+  color: #393535;
+  font-family: var(--e-global-typography-500f495-font-family), Sans-serif;
+  font-size: var(--e-global-typography-500f495-font-size);
+  font-weight: var(--e-global-typography-500f495-font-weight);
+  text-transform: var(--e-global-typography-500f495-text-transform);
+  font-style: var(--e-global-typography-500f495-font-style);
+  line-height: var(--e-global-typography-500f495-line-height);
+  letter-spacing: var(--e-global-typography-500f495-letter-spacing);
+  margin: 0;
+}
+
+.officeAddress {
+  margin-bottom: 25px;
+}
+
+.addressLine {
+  font-family: var(--e-global-typography-vamtam_h6-font-family), Sans-serif;
+  font-size: var(--e-global-typography-vamtam_h6-font-size);
+  font-weight: var(--e-global-typography-vamtam_h6-font-weight);
+  text-transform: var(--e-global-typography-vamtam_h6-text-transform);
+  font-style: var(--e-global-typography-vamtam_h6-font-style);
+  line-height: var(--e-global-typography-vamtam_h6-line-height);
+  letter-spacing: var(--e-global-typography-vamtam_h6-letter-spacing);
+  word-spacing: var(--e-global-typography-vamtam_h6-word-spacing);
+  color: #69727d;
+  margin: 0 0 5px 0;
+}
+
+.officeContacts {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contactLink {
+  background-color: transparent;
+  border: none;
+  color: #69727d;
+  cursor: pointer;
+  display: inline-block;
+  font-family: var(--e-global-typography-vamtam_h6-font-family), Sans-serif;
+  font-size: var(--e-global-typography-vamtam_h6-font-size);
+  font-weight: var(--e-global-typography-vamtam_h6-font-weight);
+  text-transform: var(--e-global-typography-vamtam_h6-text-transform);
+  font-style: var(--e-global-typography-vamtam_h6-font-style);
+  line-height: var(--e-global-typography-vamtam_h6-line-height);
+  letter-spacing: var(--e-global-typography-vamtam_h6-letter-spacing);
+  word-spacing: var(--e-global-typography-vamtam_h6-word-spacing);
+  padding: 0;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.contactLink:hover,
+.contactLink:focus {
+  color: #f7931e;
+}
+
+.contactText {
+  display: inline-block;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .officesGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+  
+  .officeName {
+    font-size: var(--e-global-typography-500f495-font-size);
+    line-height: var(--e-global-typography-500f495-line-height);
+    letter-spacing: var(--e-global-typography-500f495-letter-spacing);
+  }
+  
+  .addressLine {
+    font-size: var(--e-global-typography-vamtam_h6-font-size);
+    line-height: var(--e-global-typography-vamtam_h6-line-height);
+    letter-spacing: var(--e-global-typography-vamtam_h6-letter-spacing);
+    word-spacing: var(--e-global-typography-vamtam_h6-word-spacing);
+  }
+  
+  .contactLink {
+    font-size: var(--e-global-typography-vamtam_h6-font-size);
+    line-height: var(--e-global-typography-vamtam_h6-line-height);
+    letter-spacing: var(--e-global-typography-vamtam_h6-letter-spacing);
+    word-spacing: var(--e-global-typography-vamtam_h6-word-spacing);
+  }
+}
+
+@media (max-width: 767px) {
+  .officesSection {
+    margin-bottom: 55px;
+  }
+  
+  .officesGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .officeHeader {
+    margin-bottom: 10px;
+  }
+  
+  .officeAddress {
+    margin-bottom: 10px;
+  }
+  
+  .officeName {
+    font-size: var(--e-global-typography-500f495-font-size);
+    line-height: var(--e-global-typography-500f495-line-height);
+    letter-spacing: var(--e-global-typography-500f495-letter-spacing);
+  }
+  
+  .addressLine {
+    font-size: var(--e-global-typography-vamtam_h6-font-size);
+    line-height: var(--e-global-typography-vamtam_h6-line-height);
+    letter-spacing: var(--e-global-typography-vamtam_h6-letter-spacing);
+    word-spacing: var(--e-global-typography-vamtam_h6-word-spacing);
+  }
+  
+  .contactLink {
+    font-size: var(--e-global-typography-vamtam_h6-font-size);
+    line-height: var(--e-global-typography-vamtam_h6-line-height);
+    letter-spacing: var(--e-global-typography-vamtam_h6-letter-spacing);
+    word-spacing: var(--e-global-typography-vamtam_h6-word-spacing);
+  }
+}

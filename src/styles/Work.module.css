@@ -1,0 +1,151 @@
+.workHeadingSection {
+  padding: 80px 80px 40px 20px;
+  text-align: left;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Roboto', sans-serif;
+}
+
+.headingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.ourWorkText {
+  font-size: 18px;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.orangeLine {
+  width: 60px;
+  height: 1px;
+  margin-left: -10px;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.projectsText {
+  font-size: 66px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-top: -20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.descriptionText {
+  font-size: 14px;
+  color: var(--color-text-primary);
+  font-weight: 400;
+  font-family: 'Roboto', sans-serif;
+  margin-top: -20px;
+  letter-spacing: 0.5px;
+}
+
+.filterTabsWrapper {
+  margin-top: 80px;
+  width: 100%;
+}
+
+.filterTabsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  align-items: center;
+}
+
+.filterTab {
+  padding: 20px 25px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  transition: all 0.3s ease;
+  position: relative;
+  white-space: nowrap;
+}
+
+.filterTab:hover {
+  color: var(--color-accent);
+}
+
+.filterTabActive {
+  color: var(--color-accent);
+}
+
+.filterTabActive::after {
+  content: '';
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--color-accent);
+}
+
+.readyToWorkWrapper {
+  margin-top: 80px;
+}
+
+/* Responsive CSS for filter tabs */
+@media (max-width: 1024px) {
+  .filterTab {
+    padding: 0px 20px;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  /* Move orange line down for tablet view */
+  .filterTabActive::after {
+    bottom: 2px;
+  }
+}
+
+@media (max-width: 767px) {
+  .workHeadingSection {
+    padding: 0 20px;
+  }
+  
+  .ourWorkText {
+    margin-top: 20px;
+  }
+  
+  .filterTabsWrapper {
+    margin-top: 20px;
+  }
+  
+  .filterTabsContainer {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    margin-bottom: 10px;
+    padding-bottom: 0px;
+    justify-content: flex-start;
+  }
+  
+  .filterTab {
+    min-width: -webkit-fill-available;
+    min-width: fit-content;
+    padding: 6px 15px;
+    margin: 0;
+    border: none;
+    background: transparent;
+    text-align: center;
+  }
+  
+  .filterTabActive {
+  color: var(--color-accent);
+  background: transparent;
+  border: none;
+}
+}

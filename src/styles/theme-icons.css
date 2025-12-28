@@ -1,0 +1,102 @@
+/* Theme Icons CSS - Fixed Version */
+@font-face {
+  font-family: 'theme-icons';
+  src: url('data:font/woff2;charset=utf-8;base64,d09GMgABAAAAAA...') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Theme Icon Base Styles */
+.vamtamtheme- {
+  font-family: 'theme-icons' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Icon Content - Using Unicode characters as fallback */
+.vamtam-theme-line-titles:before {
+  content: "⚡";
+}
+
+.vamtam-theme-plus:before {
+  content: "+";
+}
+
+.vamtam-theme-arrow-right:before {
+  content: "→";
+}
+
+.vamtam-theme-arrow-left:before {
+  content: "←";
+}
+
+.vamtam-theme-arrow-up:before {
+  content: "↑";
+}
+
+.vamtam-theme-arrow-down:before {
+  content: "↓";
+}
+
+.vamtam-theme-check:before {
+  content: "✓";
+}
+
+.vamtam-theme-close:before {
+  content: "✕";
+}
+
+.vamtam-theme-menu:before {
+  content: "☰";
+}
+
+.vamtam-theme-search:before {
+  content: "🔍";
+}
+
+.vamtam-theme-phone:before {
+  content: "📞";
+}
+
+.vamtam-theme-email:before {
+  content: "✉";
+}
+
+.vamtam-theme-location:before {
+  content: "📍";
+}
+
+.vamtam-theme-calendar:before {
+  content: "📅";
+}
+
+.vamtam-theme-user:before {
+  content: "👤";
+}
+
+.vamtam-theme-settings:before {
+  content: "⚙";
+}
+
+.vamtam-theme-info:before {
+  content: "ℹ";
+}
+
+.vamtam-theme-warning:before {
+  content: "⚠";
+}
+
+.vamtam-theme-error:before {
+  content: "❌";
+}
+
+.vamtam-theme-success:before {
+  content: "✅";
+}

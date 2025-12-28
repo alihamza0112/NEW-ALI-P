@@ -1,0 +1,685 @@
+/* Google Fonts Import - Added Inter for contact section */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* CSS Variables moved to component level */
+
+/* Hero Section Layout */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  padding: 0 80px;
+}
+
+/* Background Image */
+.backgroundImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/ZQ-I-Copy-of-WhatsApp-Image-2025-04-24-at-16.53.58_b55bac3d-7-1-scaled.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+/* Dark Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 2;
+}
+
+/* Left Side - Main Content */
+.heroLeft {
+  margin-left: 30px;
+  margin-top: 210px;
+  flex: 1;
+  max-width: 60%;
+  z-index: 5;
+  position: relative;
+}
+
+/* Right Side - Contact Box */
+.heroRight {
+  flex: 0 0 auto;
+  z-index: 5;
+  position: relative;
+  align-self: right;
+  margin-right: -80px;
+  margin-top: 650px;
+}
+
+/* Elementor Headline Base Styles - Match Original Elementor */
+.elementorHeadline {
+  display: block;
+  font-size: 90px;
+  line-height: 1.2;
+  text-align: left;
+  font-family: 'Poppins', 'Montserrat', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-style: normal;
+  letter-spacing: 2px;
+  word-spacing: 0px;
+  margin-bottom: 40px;
+  margin-left: 20px;
+}
+
+.elementorHeadlineAnimationTypeWave {
+  /* Animation type wave container */
+}
+
+.elementorHeadlineLetters {
+  /* Letters animation container */
+}
+
+/* Elementor Headline Text Wrapper */
+.elementorHeadlineTextWrapper {
+  vertical-align: bottom;
+}
+
+/* Elementor Headline Plain Text - "Build. Invest." */
+.elementorHeadlinePlainText {
+  color: white;
+  font-family: 'Poppins', 'Montserrat', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Elementor Dynamic Wrapper - Match Original Elementor */
+.elementorHeadlineDynamicWrapper {
+  display: inline-block;
+  position: relative;
+  text-align: start;
+  overflow: visible;
+  transition: width 0.5s;
+  min-width: 650px;
+}
+
+/* Elementor Dynamic Text - Match Original Elementor */
+.elementorHeadlineDynamicText {
+  display: inline-block;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  position: absolute;
+  color: white;
+  font-family: 'Poppins', 'Montserrat', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.elementorHeadlineDynamicText.elementorHeadlineTextActive {
+  position: relative;
+  opacity: 1;
+}
+
+/* Elementor Dynamic Letter Animations - Match Original Elementor */
+.elementorHeadlineDynamicLetter {
+  display: inline-block;
+  opacity: 0;
+  transform: scale(0);
+}
+
+.elementorHeadlineDynamicLetter.elementorHeadlineAnimationIn {
+  animation: elementor-headline-wave-up 0.6s forwards;
+}
+
+.elementorHeadlineDynamicLetter:not(.elementorHeadlineAnimationIn) {
+  animation: elementor-headline-wave-down 0.6s forwards;
+}
+
+/* Original Elementor Wave Animation Keyframes */
+@keyframes elementor-headline-wave-up {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes elementor-headline-wave-down {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  60% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+}
+
+.headlineWrapper {
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Updated Button Container */
+.buttonContainer {
+  margin: 30px 0 0 30px;
+  z-index: 5;
+}
+
+/* Converted Button Styles - From Elementor HTML to Next.js */
+.buttonWrapper {
+  display: inline-block;
+}
+
+/* Main LEARN MORE Button - High Priority */
+.hero .elementorButton,
+.heroLeft .elementorButton,
+.buttonContainer .elementorButton {
+  background-color: var(--color-white) !important;
+  border-radius: 0px !important;
+  color: var(--color-black) !important;
+  display: inline-block !important;
+  font-size: 15px !important;
+  line-height: 1 !important;
+  padding: 17px 30px !important;
+  fill: var(--color-black) !important;
+  text-align: center !important;
+  transition: all 0.3s !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  border: 2px solid transparent !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  font-family: 'Poppins', 'Montserrat', sans-serif !important;
+  box-shadow: 0 4px 15px var(--color-shadow-dark) !important;
+}
+
+/* Main LEARN MORE Button Hover - High Priority */
+.hero .elementorButton:hover,
+.hero .elementorButton:focus,
+.heroLeft .elementorButton:hover,
+.heroLeft .elementorButton:focus,
+.buttonContainer .elementorButton:hover,
+.buttonContainer .elementorButton:focus {
+  background-color: var(--color-black) !important;
+  color: var(--color-white) !important;
+  transform: translateY(-2px) !important;
+}
+
+.buttonText {
+  display: inline-block !important;
+}
+
+.btnText {
+  display: inline !important;
+  padding-bottom: 1px !important;
+  background-image: linear-gradient(currentColor 0 0) !important;
+  background-repeat: no-repeat !important;
+  transition: background-size 0.5s, background-position 0s 0.5s !important;
+  background-position: 0 100% !important;
+  background-size: 0% 1px !important;
+}
+
+.elementorButton:hover .btnText {
+  background-position: 100% 100% !important;
+  background-size: 100% 1px !important;
+}
+
+/* Right Side White Section - Match Image Exactly */
+.whiteSection {
+  background: var(--color-white);
+  padding: 45px;
+  box-shadow: 0 10px 30px var(--color-shadow-dark);
+  text-align: center;
+  max-width: 420px;
+}
+
+.headingContainer {
+  margin-bottom: 25px;
+}
+
+.headingTitle {
+  font-family: 'Poppins', 'Montserrat', sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--color-gray-700);
+  margin: 0;
+  text-transform: none;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+/* Contact Text - Match Image Style */
+.contactText {
+  font-family: 'Poppins', 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--color-gray-700);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contactText:hover {
+  color: var(--color-accent);
+  transform: scale(1.05);
+}
+
+/* Additional Utility Classes */
+.elementor * {
+  box-sizing: border-box;
+}
+
+.elementor a {
+  box-shadow: none;
+  text-decoration: none;
+}
+
+.vamtamHasThemeWidgetStyles {
+  /* Theme widget styles container */
+}
+
+/* Contact Section - White Box - Updated to Match Image Exactly */
+.contactSection {
+  background-color: var(--color-white);
+  padding: 40px 50px;
+  position: relative;
+  box-shadow: 0 4px 20px var(--color-shadow);
+  width: 580px;
+  min-height: 150px;
+}
+
+/* Widget Wrap Container */
+.elementorWidgetWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  position: relative;
+}
+
+/* Element Base Styles */
+.elementorElement {
+  position: relative;
+  width: auto;
+  max-width: auto;
+}
+
+.elementorElement:not(:last-child) {
+  margin-bottom: 25px;
+}
+
+.elementorWidgetContainer {
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s, transform 0.4s;
+}
+
+/* Heading Styles - Updated to Match Image Font and Layout */
+.elementorHeadingTitle {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--color-gray-800);
+  line-height: 1.2;
+  margin: 0;
+  padding: 0;
+  text-transform: none;
+  letter-spacing: -0.01em;
+  position: relative;
+}
+
+.headingFirstLine {
+  display: block;
+  margin-bottom: 4px;
+}
+
+  .headingSecondLine {
+    display: flex !important;
+    align-items: center !important;
+    gap: 15px !important;
+    flex-direction: row !important;
+    position: relative !important;
+  }
+  
+  .headingSecondLine span {
+    display: inline-block !important;
+  }
+
+/* Orange Line next to "together" - Updated Position and Size */
+.orangeLine {
+  width: 40px;
+  height: 2px;
+  background: var(--color-accent);
+  border-radius: 1px;
+  margin-top: 2px;
+  display: block;
+  flex-shrink: 0;
+}
+
+/* Contact Button Styles - Updated to Match Image */
+.elementorButtonWrapper {
+  margin: 15px 0 0 0;
+}
+
+/* Contact Section Button - Override Main Button Styles */
+.contactSection .elementorButton {
+  background: none !important;
+  font-family: 'Roboto', sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+  font-style: normal !important;
+  text-decoration: none !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  color: var(--color-black) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: inline !important;
+  text-align: left !important;
+  transition: color 0.3s ease !important;
+  cursor: pointer !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  transform: none !important;
+}
+
+.contactSection .elementorButton:hover,
+.contactSection .elementorButton:focus {
+  color: var(--color-accent) !important;
+  background: none !important;
+  transform: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  text-decoration: underline !important;
+  text-decoration-color: var(--color-accent) !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 4px !important;
+}
+
+.elementorButtonContentWrapper {
+  display: inline;
+}
+
+.elementorButtonText {
+  display: inline;
+}
+
+/* Underline Animation for Contact Button */
+.vamtamHasUnderlineAnim .elementorButton .vamtamBtnText {
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(currentColor 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+.vamtamHasUnderlineAnim .elementorButton:hover .vamtamBtnText {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.vamtamHasUnderlineAnim .elementorButton:not(:hover):not(.hovered) .vamtamBtnText {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 0 40px;
+    min-height: 100vh;
+    padding-top: 120px;
+  }
+  
+  .heroLeft {
+    margin-left: 20px;
+    margin-top: 150px;
+    max-width: 55%;
+  }
+  
+  .heroRight {
+    margin-right: -40px;
+    margin-top: 400px;
+  }
+  
+  .elementorHeadline {
+    font-size: 70px;
+    letter-spacing: 1.5px;
+  }
+  
+  .elementorHeadlineDynamicWrapper {
+    width: auto !important;
+    min-width: 500px;
+  }
+  
+  .contactSection {
+    padding: 35px 40px;
+    width: 500px;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 24px;
+  }
+  
+  .orangeLine {
+    width: 35px;
+  }
+}
+
+/* Mobile Layout - Hero becomes a wrapper container */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 0 20px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-height: 95vh; /* Increased height for background */
+    position: relative;
+    overflow: visible;
+    margin-bottom: 220px; /* Increased space for contact box + next section */
+  }
+  
+  .backgroundImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 85vh; /* Increased height to match hero */
+    z-index: 1;
+  }
+  
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 85vh; /* Increased height to match hero */
+    z-index: 2;
+  }
+  
+  .heroLeft {
+    max-width: 100%;
+    margin: 120px 0 10px 10px;
+    z-index: 5;
+    position: relative;
+  }
+  
+  .heroRight {
+    position: absolute;
+    top: 100%; /* Position right after hero section ends */
+    left: 10px;
+    z-index: 10;
+    margin: 8px 0 0 0; /* Further reduced top spacing from background */
+    width: calc(100% - 40px);
+    max-width: 400px;
+  }
+  
+  .elementorHeadline {
+    font-size: 50px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    margin-left: 0;
+  }
+  
+  .elementorHeadlineDynamicWrapper {
+    min-width: 300px;
+  }
+  
+  .buttonContainer {
+    margin: 10px 0 0 0;
+    align-self: flex-start;
+  }
+  
+  .elementorButton {
+    padding: 12px 24px !important;
+    font-size: 13px !important;
+  }
+  
+  .contactSection {
+    background: transparent;
+    padding: 30px 25px;
+    border-radius: 8px;
+    box-shadow: none;
+    width: 100%;
+    max-width: 400px;
+    margin: 0;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 30px;
+    color: var(--e-global-color-vamtam_accent_1);
+  }
+  
+  .orangeLine {
+    width: 60px;
+    height: 2px;
+    background: #ff6b35 !important;
+    border-radius: 1px;
+    margin-top: 8px;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    flex-shrink: 0;
+  }
+  
+  .contactSection .elementorButton {
+    font-size: 16px !important;
+    color: var(--e-global-color-vamtam_accent_1) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 0 15px;
+    min-height: 85vh; /* Increased height for small screens */
+    margin-bottom: 200px; /* Increased space for contact box + next section */
+  }
+  
+  .backgroundImage {
+    height: 85vh; /* Increased height to match hero */
+  }
+  
+  .overlay {
+    height: 85vh; /* Increased height to match hero */
+  }
+  
+  .heroLeft {
+    margin: 290px 0 10px 5px;
+  }
+  
+  .heroRight {
+    position: absolute;
+    top: 100%; /* Position right after hero section ends */
+    left: 8px;
+    margin: 6px 0 0 0; /* Further reduced top spacing from background */
+    width: calc(100% - 30px);
+    max-width: 350px;
+  }
+  
+  .elementorHeadline {
+    font-size: 40px;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  
+  .elementorHeadlineDynamicWrapper {
+    min-width: 250px;
+  }
+  
+  .buttonContainer {
+    margin: 8px 0 0 0;
+  }
+  
+  .elementorButton {
+    padding: 10px 20px !important;
+    font-size: 12px !important;
+  }
+  
+  .contactSection {
+    background: transparent;
+    padding: 25px 20px;
+    max-width: 350px;
+    border-radius: 6px;
+    box-shadow: none;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 24px;
+  }
+  
+  .headingSecondLine {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    flex-direction: row !important;
+    position: relative !important;
+  }
+  
+  .headingSecondLine span {
+    display: inline-block !important;
+  }
+  
+  .orangeLine {
+    width: 40px;
+    height: 2px;
+    background: #ff6b35 !important;
+    border-radius: 1px;
+    margin-top: 6px;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    flex-shrink: 0;
+  }
+  
+  .contactSection .elementorButton {
+    font-size: 14px !important;
+  }
+}

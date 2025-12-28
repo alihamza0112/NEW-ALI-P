@@ -1,0 +1,368 @@
+/* ===== OUR SECTORS SECTION ===== */
+.ourSectorsSection {
+  margin-top: 80px;
+  margin-bottom: 200px;
+  padding: 0;
+}
+
+.elementorContainer {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  max-width: 1280px;
+  padding: 0 20px;
+  margin-bottom: 10px; /* Reduced from 20px to reduce gap */
+}
+
+.elementorColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorWidgetWrap {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.elementorElement {
+  position: relative;
+  width: 100%;
+}
+
+.elementorWidgetContainer {
+  position: relative;
+  width: 100%;
+}
+
+/* ===== HEADING TITLE STYLES ===== */
+.elementorHeadingTitle {
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+  color: var(--color-text-primary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: var(--e-global-typography-vamtam_h2-font-size, 50px);
+  font-weight: 600; /* Changed from 200 to 600 for bolder text like in image */
+  text-transform: var(--e-global-typography-vamtam_h2-text-transform, none);
+  font-style: var(--e-global-typography-vamtam_h2-font-style, normal);
+  line-height: var(--e-global-typography-vamtam_h2-line-height, 1.2);
+  letter-spacing: var(--e-global-typography-vamtam_h2-letter-spacing, 0px);
+  word-spacing: var(--e-global-typography-vamtam_h2-word-spacing, 0px);
+  margin-top: 0.6em;
+  margin-bottom: 0.3em;
+}
+
+.elementorSizeDefault {
+  font-size: var(--e-global-typography-vamtam_h2-font-size, 48px);
+}
+
+/* ===== SECTORS CONTAINER STYLES ===== */
+.sectorsContainer {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 20px auto 0 auto;
+  padding: 0 20px;
+  gap: 70px;
+  align-items: flex-start; /* Ensures all columns start at the same level */
+}
+
+/* ===== ELEMENTOR COLUMN STYLES ===== */
+.elementorCol33 {
+  width: 30%;
+}
+
+.elementorTopColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorElementPopulated {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+/* ===== ICON BOX WIDGET STYLES ===== */
+.elementorWidgetIconBox {
+  --icon-box-icon-margin: 14px;
+}
+
+.elementorIconBoxWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--icon-box-icon-margin, 15px);
+  text-align: left;
+  height: 100%; /* Ensures consistent height across all columns */
+}
+
+.elementorIconBoxIcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 15px;
+  height: 190px; /* Fixed height to ensure all icons align */
+}
+
+.elementorIconBoxIcon svg {
+  width: 160px;
+  height: 190px;
+  display: block; /* Ensures consistent icon alignment */
+}
+
+.elementorIconBoxIcon svg * {
+  stroke-width: 1;
+}
+
+.elementorIcon {
+  color: var(--color-text-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s;
+  margin: 0 auto;
+}
+
+.elementorIcon i {
+  display: block;
+  height: 1em;
+  position: relative;
+  width: 1em;
+  font-style: normal;
+}
+
+.elementorIconBoxContent {
+  flex-grow: 1;
+  width: 100%;
+}
+
+.elementorIconBoxTitle {
+  color: var(--color-text-primary);
+  font-family: var(--e-global-typography-vamtam_h4-font-family, Sans-serif);
+  font-size: var(--e-global-typography-vamtam_h4-font-size, 24px);
+  font-weight: 400;
+  text-transform: var(--e-global-typography-vamtam_h4-text-transform, none);
+  font-style: var(--e-global-typography-vamtam_h4-font-style, normal);
+  line-height: var(--e-global-typography-vamtam_h4-line-height, 1.2);
+  letter-spacing: var(--e-global-typography-vamtam_h4-letter-spacing, 0px);
+  word-spacing: var(--e-global-typography-vamtam_h4-word-spacing, 0px);
+  margin: 0 0 15px 0;
+}
+
+.elementorIconBoxDescription {
+  margin: 0;
+  color: var(--color-text-primary);
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+  height: 98px; /* Fixed height for exactly 5 lines (14px * 1.4 * 5) */
+  width: 100%;
+  max-width: 280px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  display: flex;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+/* ===== HEADING WIDGET STYLES (FOR TAGS) ===== */
+.elementorWidgetWidthAuto {
+  width: auto;
+  max-width: auto;
+}
+
+.elementorWidgetHeading .elementorHeadingTitle {
+  color: var(--color-text-tertiary);
+  font-family: var(--e-global-typography-vamtam_h6-font-family, Sans-serif);
+  font-size: var(--e-global-typography-vamtam_h6-font-size, 12px);
+  font-weight: var(--e-global-typography-vamtam_h6-font-weight, 400);
+  text-transform: var(--e-global-typography-vamtam_h6-text-transform, none);
+  font-style: var(--e-global-typography-vamtam_h6-font-style, normal);
+  line-height: var(--e-global-typography-vamtam_h6-line-height, 1.2);
+  letter-spacing: var(--e-global-typography-vamtam_h6-letter-spacing, 0px);
+  word-spacing: var(--e-global-typography-vamtam_h6-word-spacing, 0px);
+  margin-top: 0;
+}
+
+.elementorWidgetHeading .elementorWidgetContainer {
+  background-color: var(--color-bg-tertiary);
+  margin: 2px 2px 0px 0px;
+  padding: 2px 6px 2px 6px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.elementorWidgetHeading .elementorWidgetContainer:last-child {
+  margin-right: 0;
+}
+
+.elementorWidgetHeading .elementorHeadingTitle a {
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  text-decoration: none;
+}
+
+.elementorWidgetHeading .elementorHeadingTitle a:hover {
+  color: var(--color-accent);
+}
+
+/* ===== BUILDINGS COLUMN SPECIFIC STYLES ===== */
+.buildingsColumn .elementorElementPopulated {
+  margin-block-start: 0%;
+  margin-inline-start: 0%;
+  margin-block-end: 0%;
+  margin-inline-end: 26%;
+  --e-column-margin-right: 26%;
+  --e-column-margin-left: 0%;
+}
+
+.buildingsColumn .elementorWidgetIconBox > .elementorWidgetContainer {
+  margin: 0px 0px 5px 0px;
+}
+
+.buildingsColumn .elementorWidgetIconBox .elementorIconBoxWrapper {
+  text-align: left;
+}
+
+.buildingsColumn .elementorWidgetIconBox {
+  --icon-box-icon-margin: 14px;
+}
+
+.buildingsColumn .elementorWidgetIconBox .elementorIconBoxTitle {
+  margin-block-end: 15px;
+}
+
+.buildingsColumn .elementorWidgetIconBox.elementorViewDefault .elementorIcon {
+  fill: var(--color-text-primary);
+  color: var(--color-text-primary);
+  border-color: var(--color-text-primary);
+}
+
+.buildingsColumn .elementorWidgetIconBox .elementorIcon {
+  font-size: 77px;
+}
+
+.buildingsColumn .elementorWidgetHeading {
+  width: auto;
+  max-width: auto;
+}
+
+.buildingsColumn .elementorWidgetHeading > .elementorWidgetContainer {
+  background-color: var(--color-bg-tertiary);
+  margin: 2px 2px 0px 0px;
+  padding: 2px 6px 2px 6px;
+}
+
+.buildingsColumn .elementorWidgetHeading:last-child > .elementorWidgetContainer {
+  margin: 2px 0px 0px 0px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .ourSectorsSection {
+    margin-top: 40px;
+    margin-bottom: 90px;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: var(--e-global-typography-vamtam_h2-font-size, 42px);
+    line-height: var(--e-global-typography-vamtam_h2-line-height, 1.2);
+    letter-spacing: var(--e-global-typography-vamtam_h2-letter-spacing, 0px);
+    word-spacing: var(--e-global-typography-vamtam_h2-word-spacing, 0px);
+  }
+  
+  .elementorSizeDefault {
+    font-size: var(--e-global-typography-vamtam_h2-font-size, 42px);
+  }
+  
+  .elementorCol33 {
+    margin-inline-end: 5%;
+  }
+  
+  .buildingsColumn .elementorElementPopulated {
+    margin-block-start: 0%;
+    margin-inline-start: 0%;
+    margin-block-end: 0%;
+    margin-inline-end: 5%;
+    --e-column-margin-right: 5%;
+    --e-column-margin-left: 0%;
+  }
+}
+
+@media (max-width: 767px) {
+  .ourSectorsSection {
+    margin-top: 40px;
+    margin-bottom: 60px;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: var(--e-global-typography-vamtam_h2-font-size, 42px);
+    line-height: var(--e-global-typography-vamtam_h2-line-height, 1.2);
+    letter-spacing: var(--e-global-typography-vamtam_h2-letter-spacing, 0px);
+    word-spacing: var(--e-global-typography-vamtam_h2-word-spacing, 0px);
+    font-weight: 400;
+    margin-top: 0.3em;
+    margin-bottom: 0.2em;
+  }
+  
+  .elementorSizeDefault {
+    font-size: var(--e-global-typography-vamtam_h2-font-size, 42px);
+  }
+  
+  .elementorContainer {
+    padding: 0 15px;
+  }
+  
+  .sectorsContainer {
+    flex-direction: column;
+    padding: 0 15px;
+  }
+  
+  .elementorCol33 {
+    width: 100%;
+    margin-inline-end: 0%;
+  }
+  
+  .elementorIconBoxWrapper {
+    text-align: left;
+    gap: 8px;
+  }
+  
+  .elementorIconBoxIcon {
+    margin-bottom: 8px;
+    height: 150px;
+  }
+  
+  .elementorIconBoxDescription {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    text-align: left;
+  }
+  
+  .elementorIconBoxTitle {
+    text-align: left;
+  }
+  
+  .buildingsColumn .elementorElementPopulated {
+    margin-block-start: 0%;
+    margin-inline-start: 0%;
+    margin-block-end: 0%;
+    margin-inline-end: 0%;
+    --e-column-margin-right: 0%;
+    --e-column-margin-left: 0%;
+  }
+}

@@ -1,0 +1,165 @@
+.ourClientsSection {
+  margin-top: 140px;
+  margin-bottom: 140px;
+  padding: 0 30px;
+  position: relative;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.leftColumn {
+  width: 17.886%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border-right: 1px solid #e9ecef;
+  padding: 20px 0;
+}
+
+.titleWrapper {
+  width: 100%;
+}
+
+.title {
+  color: #000000;
+  font-family: 'Roboto', sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 0.8em;
+  word-spacing: 0.5px;
+  margin: 0;
+  text-align: left;
+}
+
+.rightColumn {
+  width: 82.114%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 0;
+}
+
+.logosContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.logo {
+  max-width: 100%;
+  height: auto;
+  filter: brightness(0);
+  opacity: 1;
+  transition: all 0.3s ease;
+  max-height: 30px;
+  width: auto;
+}
+
+.logoWrapper:hover .logo {
+  filter: brightness(0);
+  opacity: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .ourClientsSection {
+    margin-top: 120px;
+    margin-bottom: 120px;
+  }
+  
+  .container {
+    max-width: 1024px;
+  }
+  
+  .leftColumn {
+    width: 15%;
+    margin-right: 10px;
+  }
+  
+  .rightColumn {
+    width: 85%;
+  }
+  
+  .logosContainer {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ourClientsSection {
+    margin-top: 45px;
+    margin-bottom: 60px;
+    padding: 0 20px;
+  }
+  
+  .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .leftColumn {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e9ecef;
+    margin-bottom: 0;
+    padding: 20px 0 25px 0;
+  }
+  
+  .rightColumn {
+    width: 100%;
+    justify-content: flex-start;
+    padding: 0;
+  }
+  
+  .logosContainer {
+    justify-content: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .logoWrapper {
+    margin: 20px 10px 0 0;
+  }
+  
+  .logoWrapper:nth-child(2) {
+    margin: 20px 20px 0 0;
+  }
+  
+  .logoWrapper:nth-child(3) {
+    margin: 30px 20px 0 0;
+  }
+  
+  .logoWrapper:nth-child(4) {
+    margin: 30px 20px 0 0;
+  }
+  
+  .logoWrapper:nth-child(5) {
+    margin: 30px 0 0 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .leftColumn {
+    width: 15%;
+  }
+  
+  .rightColumn {
+    width: 85%;
+  }
+}

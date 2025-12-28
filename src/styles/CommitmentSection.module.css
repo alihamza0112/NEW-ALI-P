@@ -1,0 +1,311 @@
+/* CommitmentSection Styles - Combined OUR IMPACT + Commitment */
+
+/* Section Container */
+.commitmentSection {
+  margin-top: 80px;
+  margin-bottom: 80px;
+  padding: 0;
+  background-color: transparent;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+/* Widget Wrap */
+.widgetWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Combined Section - OUR IMPACT + Commitment */
+.combinedSection {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* Left Content - Our Commitment To Community + Heading */
+.leftContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.impactTitle {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-size: var(--e-global-typography-vamtam_h5-font-size, 16px);
+  font-weight: 400;
+  text-transform: none;
+  color: #000000;
+}
+
+.orangeLine {
+  width: 57px;
+  height: 1px;
+  background-color: #ff6b35;
+  flex-shrink: 0;
+}
+
+.commitmentHeading {
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+  width: 65%;
+  max-width: 350px;
+}
+
+/* Right Content - Descriptive Text */
+.rightContent {
+  flex: 1;
+  padding-top: 35px;
+  padding-left: 35px;
+}
+
+.rightContent p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+/* Background Image Section - Updated with New Urban Street Image */
+.backgroundImageSection {
+  margin-top: 80px;
+  background-image: url('https://konstruktion.vamtam.com/wp-content/uploads/2022/11/pexels-samson-katt-5225234.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  min-height: 60vh;
+  border-radius: 0;
+  padding: 20px;
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.backgroundContainer {
+  width: 100%;
+  height: 100%;
+  min-height: 60vh;
+}
+
+.backgroundWrapper {
+    width: 100%;
+  height: 100%;
+  min-height: 60vh;
+}
+
+/* Animation for slideInUp effect */
+@keyframes slideInUp {
+  from {
+    transform: translate3d(0, 100%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.slideInUp {
+  animation-name: slideInUp;
+  animation-duration: 1.25s;
+  animation-fill-mode: both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slideInUp {
+    animation: none;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 20px;
+  }
+  
+  .commitmentSection {
+    margin-top: 100px !important;
+    margin-bottom: 100px !important;
+  }
+  
+  .combinedSection {
+    flex-direction: column;
+    gap: 30px;
+    align-items: flex-start;
+  }
+  
+  .leftContent {
+    width: 100%;
+    gap: 15px;
+  }
+  
+  .commitmentHeading {
+    font-size: 26px;
+    width: 100%;
+    max-width: 600px;
+    line-height: 1.3;
+  }
+  
+  .rightContent {
+    width: 100%;
+    padding-top: 20px;
+    padding-left: 0;
+    margin-top: 0;
+  }
+  
+  .rightContent p {
+    font-size: 15px;
+    margin-top: 0;
+    line-height: 1.7;
+  }
+  
+.backgroundImageSection {
+    margin-top: 100px;
+    min-height: 50vh;
+    padding: 15px;
+    max-width: 1000px;
+}
+
+.backgroundContainer {
+    min-height: 50vh;
+}
+
+.backgroundWrapper {
+    min-height: 50vh;
+  }
+  
+  /* Orange Line Positioning for Responsive */
+  .impactTitle {
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: nowrap;
+  }
+  
+  .orangeLine {
+    width: 50px;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  .commitmentSection {
+    margin-top: 40px !important;
+    margin-bottom: 100px !important;
+  }
+  
+  .combinedSection {
+    gap: 25px;
+  }
+  
+  .leftContent {
+    gap: 12px;
+  }
+  
+  .commitmentHeading {
+    font-size: 24px;
+    width: 100%;
+    max-width: 100%;
+    line-height: 1.4;
+  }
+  
+  .rightContent {
+    padding-top: 15px;
+    padding-left: 0;
+    margin-top: 0;
+  }
+  
+  .rightContent p {
+    font-size: 14px;
+    margin-top: 0;
+    line-height: 1.6;
+  }
+  
+  .backgroundImageSection {
+    margin-top: 80px !important;
+    padding: 0 15px;
+    min-height: 40vh;
+    max-width: 800px;
+  }
+  
+  .backgroundContainer {
+    min-height: 40vh;
+  }
+  
+  .backgroundWrapper {
+    min-height: 40vh;
+  }
+  
+  /* Orange Line Positioning for Mobile */
+  .impactTitle {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+  }
+  
+  .orangeLine {
+    width: 40px;
+  }
+  
+  .impactTitle span {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 10px;
+  }
+  
+  .commitmentSection {
+    margin-top: 50px !important;
+    margin-bottom: 90px !important;
+  }
+  
+  .combinedSection {
+    gap: 20px;
+  }
+  
+  .commitmentHeading {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+  
+  .rightContent {
+    padding-top: 10px;
+  }
+  
+  .rightContent p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  
+  .impactTitle {
+    gap: 8px;
+  }
+  
+  .orangeLine {
+    width: 35px;
+  }
+}

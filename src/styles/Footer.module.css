@@ -1,0 +1,817 @@
+/* Footer Styles - Matching the Image Design */
+
+.footer {
+  background-color: var(--color-white);
+  padding: 80px 30px 110px 30px;
+  margin-top: 60px;
+  margin-bottom: 0;
+}
+
+.footerContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+}
+
+/* Logo Section */
+.logoSection {
+  flex: 0 0 20%;
+  padding: 0 0 20px 0;
+}
+
+.logoLink {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-decoration: none;
+  gap: 12px;
+}
+
+.logoIcon {
+  color: var(--color-black);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.logoImage {
+  width: 145px;
+  height: auto;
+  display: block;
+  vertical-align: middle;
+}
+
+/* Contact Section */
+.contactSection {
+  flex: 1;
+  display: flex;
+  gap: 0;
+}
+
+.contactColumn {
+  flex: 1;
+  padding: 0 5px 0 0;
+}
+
+.contactColumn:last-child {
+  padding-right: 0;
+}
+
+.locationTitle {
+  font-family: var(--e-global-typography-vamtam_h6-font-family, 'Arial'), sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-style: normal;
+  text-decoration: none;
+  line-height: 2em;
+  letter-spacing: 0px;
+  word-spacing: 0em;
+  color: var(--color-gray-700);
+  margin: 0 0 15px 0;
+}
+
+.contactInfo {
+  font-family: var(--e-global-typography-vamtam_h6-font-family, 'Arial'), sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--color-black);
+}
+
+.contactInfo p {
+  margin: 0 0 8px 0;
+  color: var(--color-black) !important;
+}
+
+.contactInfo a {
+  color: var(--color-black);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contactInfo a:hover {
+  color: var(--color-accent);
+}
+
+/* Navigation Section Below Footer */
+.navigationSection {
+  background-color: var(--color-white);
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0 30px;
+}
+
+.navigationContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+}
+
+.navigationColumn {
+  flex: 1;
+  padding: 0;
+}
+
+.navigationButton {
+  background-color: transparent;
+  font-family: "Archivo", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-style: normal;
+  line-height: 2em;
+  letter-spacing: 0.5px;
+  color: var(--color-black);
+  border-style: solid;
+  border-width: 0px 0px 1px 0px;
+  border-color: var(--color-gray-200);
+  border-radius: 0px 0px 0px 0px;
+  padding: 0px 0px 15px 0px;
+  text-decoration: none;
+  transition: all 0.3s;
+  display: block;
+  text-align: left;
+  margin: 0 20px 0 0;
+}
+
+.navigationButton:hover,
+.navigationButton:focus {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.navigationText {
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(var(--color-accent) 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+}
+
+.navigationButton:hover .navigationText {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.navigationButton:not(:hover) .navigationText {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+/* Bottom Footer Section - Fixed visibility */
+.bottomFooterSection {
+  background-color: var(--color-white);
+  margin-top: 70px;
+  margin-bottom: 60px;
+  padding: 20px 30px 60px 30px;
+  position: relative;
+  min-height: 80px;
+  overflow: visible;
+  z-index: 1;
+}
+
+.bottomFooterContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.bottomFooterColumn {
+  flex: 1;
+  padding: 0;
+}
+
+/* Left Column - Copyright */
+.copyrightText {
+  font-family: "Titillium Web", sans-serif;
+  font-size: 12px;
+  font-weight: normal;
+  text-transform: none;
+  font-style: normal;
+  text-decoration: none;
+  line-height: 1.8em;
+  letter-spacing: 0px;
+  word-spacing: 0em;
+  color: var(--color-black);
+  margin: 0 5px 0 0;
+  display: inline;
+}
+
+.vamtamLink {
+  background-color: transparent;
+  font-family: var(--e-global-typography-vamtam_h6-font-family, 'Arial'), sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.8em;
+  color: var(--color-black);
+  border-style: solid;
+  border-width: 0px 0px 0px 0px;
+  border-color: transparent;
+  border-radius: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;
+  text-decoration: none;
+  transition: all 0.3s;
+  display: inline;
+}
+
+.vamtamLink:hover,
+.vamtamLink:focus {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.vamtamText {
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(var(--color-accent) 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+}
+
+.vamtamLink:hover .vamtamText {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.vamtamLink:not(:hover) .vamtamText {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+/* Middle Column - Social Media */
+.socialNav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.socialNavList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.socialNavItem {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.socialNavItem:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 20px;
+  background-color: var(--color-gray-200);
+}
+
+.socialNavLink {
+  font-family: var(--e-global-typography-vamtam_h6-font-family, 'Arial'), sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.8em;
+  letter-spacing: 0px;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  transition: all 0.3s;
+  padding: 1px 20px 1px 20px;
+  display: block;
+  position: relative;
+}
+
+.socialNavLink:hover,
+.socialNavLink:focus {
+  color: var(--color-accent);
+}
+
+.socialNavText {
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(var(--color-accent) 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+}
+
+.socialNavLink:hover .socialNavText {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.socialNavLink:not(:hover) .socialNavText {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+/* Right Column - Policy Links */
+.policyNav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.policyNavList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.policyNavItem {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.policyNavItem:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 20px;
+  background-color: var(--color-gray-200);
+}
+
+.policyNavLink {
+  font-family: var(--e-global-typography-vamtam_h6-font-family, 'Arial'), sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.8em;
+  letter-spacing: 0px;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  transition: all 0.3s;
+  padding: 1px 20px 1px 20px;
+  display: block;
+  position: relative;
+}
+
+.policyNavLink:hover,
+.policyNavLink:focus {
+  color: var(--color-accent);
+}
+
+.policyNavText {
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(var(--color-accent) 0 0);
+  background-repeat: no-repeat;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+}
+
+.policyNavLink:hover .policyNavText {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.policyNavLink:not(:hover) .policyNavText {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+/* Back to Top Button Styles */
+.backToTopButton {
+  position: absolute;
+  bottom: 80px;
+  right: 0;
+  z-index: 100;
+  width: initial;
+  max-width: initial;
+}
+
+.backToTopLink {
+  background-color: transparent;
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.8em;
+  letter-spacing: 0px;
+  color: var(--color-black);
+  border-style: solid;
+  border-width: 0px 0px 0px 0px;
+  border-color: transparent;
+  padding: 0px 0px 0px 0px;
+  text-decoration: none;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  transform: rotate(-90deg);
+  transform-origin: right bottom;
+}
+
+.backToTopLink:hover,
+.backToTopLink:focus {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.backToTopIcon {
+  align-items: center;
+  display: flex;
+  color: var(--color-black);
+}
+
+.backToTopText {
+  display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .footer {
+    margin-top: 60px;
+    margin-bottom: 0;
+  }
+  
+  .navigationSection {
+    margin-bottom: 0;
+  }
+  
+  .bottomFooterSection {
+    margin-bottom: 60px;
+    padding: 20px 20px 80px 20px;
+    min-height: 100px;
+    overflow: visible;
+  }
+  
+  .logoSection {
+    width: 100%;
+    padding-bottom: 30px;
+  }
+  
+  .contactSection {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .contactColumn {
+    width: 26%;
+    padding: 0 5px 0 0;
+  }
+  
+  .contactColumn:nth-child(2) {
+    width: 27%;
+  }
+  
+  .contactColumn:nth-child(3) {
+    width: 24%;
+  }
+  
+  .contactColumn:nth-child(4) {
+    width: 23%;
+  }
+  
+  .locationTitle {
+    font-size: 13px !important;
+    margin-bottom: 12px !important;
+  }
+  
+  .contactInfo {
+    font-size: 12px !important;
+  }
+  
+  .contactInfo p {
+    margin-bottom: 6px !important;
+  }
+  
+  .navigationButton {
+    padding: 0px 30px 15px 0px;
+    margin: 0 20px 0 0;
+  }
+  
+  .navigationColumn:nth-child(2) .navigationButton {
+    padding: 0px 40px 15px 0px;
+    margin: 0 20px 0 0;
+  }
+  
+  .navigationColumn:nth-child(3) .navigationButton {
+    padding: 0px 60px 15px 0px;
+    margin: 0 20px 0 0;
+  }
+  
+  .navigationColumn:nth-child(4) .navigationButton {
+    padding: 0px 15px 15px 0px;
+    margin: 0 20px 0 0;
+  }
+  
+  .navigationColumn:nth-child(5) .navigationButton {
+    padding: 0px 30px 15px 0px;
+    margin: 0 20px 0 0;
+  }
+  
+  .bottomFooterContainer {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .bottomFooterColumn:nth-child(1) {
+    width: 25%;
+  }
+  
+  .bottomFooterColumn:nth-child(2) {
+    width: 40%;
+  }
+  
+  .bottomFooterColumn:nth-child(3) {
+    width: 35%;
+  }
+  
+  .socialNavList,
+  .policyNavList {
+    gap: 24px;
+  }
+  
+  .socialNavLink,
+  .policyNavLink {
+    padding: 1px 15px 1px 15px;
+  }
+  
+  .socialNavItem:not(:last-child)::after,
+  .policyNavItem:not(:last-child)::after {
+    right: -15px;
+  }
+  
+  .backToTopButton {
+    bottom: 100px;
+    width: 103px;
+    max-width: 103px;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer {
+    margin-top: 40px;
+    margin-bottom: 0;
+    padding: 40px 20px 30px 20px;
+  }
+  
+  .navigationSection {
+    margin-bottom: 0;
+    padding: 0px 20px 0px 20px;
+  }
+  
+  .bottomFooterSection {
+    margin-bottom: 60px;
+    padding: 20px 20px 80px 20px;
+    min-height: 100px;
+    overflow: visible;
+  }
+  
+  .footerContainer {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 30px !important;
+  }
+  
+  .logoSection {
+    width: 100% !important;
+    padding-bottom: 20px !important;
+  }
+  
+  .contactSection {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 30px !important;
+    flex-wrap: wrap !important;
+  }
+  
+  .contactColumn {
+    width: 100% !important;
+    padding: 0 !important;
+    margin-top: 0 !important;
+    flex: none !important;
+  }
+  
+  .contactColumn:nth-child(3),
+  .contactColumn:nth-child(4) {
+    margin-top: 0 !important;
+  }
+  
+  .locationTitle {
+    font-size: 13px !important;
+    margin-bottom: 10px !important;
+    color: var(--color-black) !important;
+  }
+  
+  .contactInfo {
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+  }
+  
+  .contactInfo p {
+    margin-bottom: 5px !important;
+  }
+  
+  .navigationContainer {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 25px !important;
+    margin-top: 20px !important;
+  }
+  
+  .navigationColumn {
+    width: 100% !important;
+    flex: none !important;
+  }
+  
+  .navigationColumn:nth-child(1) {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+  
+  .navigationColumn:nth-child(2) {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+  
+  .navigationColumn:nth-child(3) {
+    grid-column: 1 !important;
+    margin-top: 12px !important;
+  }
+  
+  .navigationColumn:nth-child(4) {
+    grid-column: 2 !important;
+    margin-top: 12px !important;
+  }
+  
+  .navigationColumn:nth-child(5) {
+    grid-column: 1 !important;
+    margin-top: 24px !important;
+  }
+  
+  .navigationButton {
+    padding: 0px 0px 10px 0px !important;
+    text-align: left !important;
+    margin: 0 !important;
+    font-size: 15px !important;
+    line-height: 1.3 !important;
+  }
+  
+  .bottomFooterContainer {
+    flex-direction: column !important;
+    gap: 20px !important;
+    align-items: flex-start !important;
+  }
+  
+  .bottomFooterColumn:nth-child(1) {
+    width: 40% !important;
+    padding-bottom: 20px !important;
+  }
+  
+  .bottomFooterColumn:nth-child(2) {
+    width: 60% !important;
+    padding-bottom: 15px !important;
+  }
+  
+  .bottomFooterColumn:nth-child(3) {
+    width: 100% !important;
+  }
+  
+  .socialNavList,
+  .policyNavList {
+    gap: 12px;
+  }
+  
+  .socialNavLink,
+  .policyNavLink {
+    padding: 1px 10px 1px 10px;
+  }
+  
+  .socialNavItem:not(:last-child)::after,
+  .policyNavItem:not(:last-child)::after {
+    right: -10px;
+  }
+  
+  .backToTopButton {
+    bottom: -10px;
+    right: -15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 40px 15px 20px 15px;
+  }
+  
+  .contactSection {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+  }
+  
+  .contactColumn {
+    width: 100% !important;
+    margin-top: 0 !important;
+  }
+  
+  .logoImage {
+    width: 120px;
+  }
+  
+  .locationTitle {
+    font-size: 12px !important;
+    margin-bottom: 8px !important;
+  }
+  
+  .contactInfo {
+    font-size: 11px !important;
+    line-height: 1.3 !important;
+  }
+  
+  .contactInfo p {
+    margin-bottom: 4px !important;
+  }
+  
+  .navigationContainer {
+    gap: 20px !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+  }
+  
+  .navigationColumn {
+    width: 100% !important;
+    flex: none !important;
+  }
+  
+  .navigationColumn:nth-child(1) {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+  
+  .navigationColumn:nth-child(2) {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+  
+  .navigationColumn:nth-child(3) {
+    grid-column: 1 !important;
+    margin-top: 10px !important;
+  }
+  
+  .navigationColumn:nth-child(4) {
+    grid-column: 2 !important;
+    margin-top: 10px !important;
+  }
+  
+  .navigationColumn:nth-child(5) {
+    grid-column: 1 !important;
+    margin-top: 20px !important;
+  }
+  
+  .navigationButton {
+    text-align: left !important;
+    padding: 0px 0px 8px 0px !important;
+    font-size: 14px !important;
+    margin: 0 !important;
+  }
+  
+  .bottomFooterSection {
+    padding: 20px 15px 80px 15px;
+    margin-bottom: 60px;
+    min-height: 100px;
+    overflow: visible;
+  }
+  
+  .bottomFooterColumn {
+    width: 100% !important;
+  }
+}

@@ -1,0 +1,103 @@
+/* Elementor Section Styles */
+.elementorSection {
+  position: relative;
+  padding-left: 30px;
+  padding-right: 30px;
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  z-index: 200;
+  background-image: url("https://konstruktion.vamtam.com/wp-content/uploads/2022/11/pexels-chen-yang-10987834.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.elementorTopSection {
+  /* Additional top section styles if needed */
+}
+
+.elementorElement {
+  /* Base element styles */
+}
+
+.elementorSectionFullWidth {
+  width: 100%;
+}
+
+.elementorSectionHeightMinHeight .elementorContainer {
+  min-height: 60vh;
+}
+
+.elementorSectionStretched {
+  position: relative;
+  width: 100%;
+}
+
+.elementorSectionHeightDefault {
+  /* Default height styles */
+}
+
+.elementorSectionItemsMiddle .elementorContainer {
+  align-items: center;
+}
+
+.elementorContainer {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+
+.elementorColumnGapDefault {
+  /* Default column gap */
+}
+
+.elementorColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorCol100 {
+  width: 100%;
+}
+
+.elementorTopColumn {
+  /* Top column styles */
+}
+
+.elementorWidgetWrap {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .elementorSection .elementorContainer {
+    flex-wrap: wrap;
+    min-height: 40vh;
+  }
+  
+  .elementorSection {
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementorSection .elementorContainer {
+    min-height: 30vh;
+  }
+  
+  .elementorSection {
+    padding: 0 20px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+  .elementorColumn {
+    width: 100%;
+  }
+}

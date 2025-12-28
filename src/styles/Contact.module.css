@@ -1,0 +1,70 @@
+/* Contact Page Global Styles */
+.contactPage {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Global form styles */
+.formSection {
+  background-color: #ffffff;
+}
+
+/* Global button styles */
+.submitButton {
+  background-color: #f7931e;
+  border: 2px solid #f7931e;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.submitButton:hover {
+  background-color: #ffffff;
+  color: #1f2124;
+  border-color: #f7931e;
+}
+
+/* Global input styles */
+.textField,
+.textareaField,
+.selectField {
+  border: 1px solid #e6e6e6;
+  transition: border-color 0.3s ease;
+}
+
+.textField:focus,
+.textareaField:focus,
+.selectField:focus {
+  border-color: #f7931e;
+  outline: none;
+}
+
+/* Global link styles */
+.contactLink {
+  color: #69727d;
+  transition: color 0.3s ease;
+}
+
+.contactLink:hover {
+  color: #f7931e;
+}
+
+/* Responsive container */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    max-width: 1024px;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    max-width: 767px;
+    padding: 0 20px;
+  }
+}

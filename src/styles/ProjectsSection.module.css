@@ -1,0 +1,217 @@
+/* Import Poppins font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===== PROJECTS SECTION ===== */
+.projectsSection {
+  background: var(--color-bg-primary);
+  padding: 120px 0 80px 0;
+  margin-top: 60px;
+}
+
+.elementorWidgetWrap {
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+
+.elementorElement {
+  width: 100%;
+}
+
+.elementorWidgetContainer {
+  position: relative;
+}
+
+/* ===== ANIMATIONS ===== */
+.animated {
+  animation-duration: 1.25s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    animation: none;
+  }
+}
+
+/* slideInUp Animation */
+.slideInUp {
+  animation-name: slideInUp;
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translate3d(0, 100%, 0);
+    visibility: visible;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* fadeIn Animation */
+.fadeIn {
+  animation-name: fadeIn;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ===== PROJECTS TITLE WITH ORANGE LINE ===== */
+.projectsTitleContainer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.projectsTitle {
+  color: var(--color-text-dark);
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  word-spacing: 0px;
+  margin: 0;
+}
+
+.orangeLine {
+  width: 55px;
+  margin-left: -10px;
+  height: 1px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+/* ===== MAIN TEXT CONTENT ===== */
+.mainTextContainer {
+  margin-bottom: 50px;
+}
+
+.mainText {
+  color: var(--color-text-dark);
+  font-family: 'Roboto', sans-serif;
+  font-size: 56px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.3;
+  letter-spacing: 0.5px;
+  word-spacing: 0px;
+  margin: 0;
+  max-width: 900px;
+}
+
+/* ===== VIEW ALL PROJECTS BUTTON ===== */
+.buttonContainer {
+  margin-top: 0;
+}
+
+.viewProjectsButton {
+  background: none !important;
+  color: var(--color-text-dark);
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  text-transform: none;
+  font-style: normal;
+  text-decoration: none;
+  line-height: 1.4;
+  letter-spacing: 0px;
+  word-spacing: 0px;
+  display: inline-block;
+  text-align: left;
+  transition: all 0.3s;
+  cursor: pointer;
+  position: relative;
+  box-shadow: none !important;
+}
+
+.viewProjectsButton::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-accent);
+  transition: width 0.3s ease;
+}
+
+.viewProjectsButton:hover::after {
+  width: 100%;
+}
+
+.viewProjectsButton:hover {
+  color: var(--color-accent);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .elementorWidgetWrap {
+    padding: 0 60px;
+  }
+  
+  .mainText {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+  
+  .projectsTitle {
+    font-size: 16px;
+  }
+  
+  .orangeLine {
+    width: 35px;
+  }
+}
+
+@media (max-width: 767px) {
+  .projectsSection {
+    padding: 25px 0 20px 0;
+    margin-top: 15px;
+  }
+  
+  .elementorWidgetWrap {
+    padding: 0 30px;
+    text-align: left;
+  }
+  
+  .projectsTitleContainer {
+    justify-content: flex-start;
+    margin-bottom: 20px;
+  }
+  
+  .mainText {
+    font-size: 36px;
+    line-height: 1.1;
+    text-align: left;
+    margin: 0 0 30px 0;
+  }
+  
+  .buttonContainer {
+    text-align: left;
+  }
+  
+  .viewProjectsButton {
+    text-align: left;
+    font-size: 15px;
+  }
+  
+  .orangeLine {
+    width: 30px;
+  }
+}

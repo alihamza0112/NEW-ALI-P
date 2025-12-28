@@ -1,0 +1,252 @@
+/* OurFocus Section Styles */
+
+.ourFocusSection {
+  background-color: #ffffff;
+  min-height: 78vh;
+  margin-top: 0px;
+  margin-bottom: 140px;
+  padding: 100px 30px 105px 30px;
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  display: flex;
+  align-items: flex-start;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  position: relative;
+}
+
+.column {
+  width: 100%;
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.widgetWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  position: relative;
+}
+
+/* Icon Box Widget */
+.elementorElement {
+  position: relative;
+  width: auto;
+  max-width: auto;
+}
+
+.elementorPositionRight {
+  width: auto;
+  max-width: auto;
+  --icon-box-icon-margin: 20px;
+}
+
+.widgetContainer {
+  margin: 0px 0px 15px 0px;
+  transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration,.4s);
+}
+
+.iconBoxWrapper {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 20px;
+  text-align: end;
+}
+
+.iconBoxIcon {
+  display: inline-flex;
+  flex: 0 0 auto;
+}
+
+.elementorIcon {
+  color: var(--color-accent);
+  display: inline-block;
+  font-size: 30px;
+  line-height: 1;
+  text-align: center;
+  transition: all .3s;
+  fill: var(--color-accent);
+  border-color: var(--color-accent);
+  width: 45px;
+  height: 2px;
+}
+
+.vamtamThemeLineTitles {
+  display: block;
+  height: 1em;
+  position: relative;
+  width: 1em;
+  font-family: 'theme-icons' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.vamtamThemeLineTitles::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 10%;
+  transform: translate(-50%, -50%);
+  width: 45px;
+  height: 2px;
+  background-color: var(--color-accent);
+  border-radius: 1px;
+}
+
+.iconBoxContent {
+  flex-grow: 1;
+  width: 100%;
+}
+
+.iconBoxTitle {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-gray-700);
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.3;
+  letter-spacing: 0.1px;
+}
+
+/* Heading Widget */
+.widgetHeading {
+  margin: 0;
+}
+
+.headingTitle {
+  color:black;
+  font-family: 'Roboto', sans-serif;
+  font-size: 66px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+  margin: 0;
+  padding: 0;
+  max-width: 800px;
+}
+
+/* Initial state for elements */
+.elementorPositionRight,
+.widgetHeading {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+/* Animation for slideInUp effect */
+@keyframes slideInUp {
+  from {
+    transform: translate3d(0, 100%, 0);
+    visibility: visible;
+    opacity: 0;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+.slideInUp {
+  animation-name: slideInUp;
+  animation-duration: 1.25s;
+  animation-fill-mode: both;
+  animation-timing-function: ease-out;
+}
+
+/* Staggered animation delays */
+.elementorPositionRight.slideInUp {
+  animation-delay: 0.2s;
+}
+
+.widgetHeading.slideInUp {
+  animation-delay: 0.4s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slideInUp {
+    animation: none;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .ourFocusSection {
+    margin-top: 0px;
+    margin-bottom: 100px;
+    padding: 100px 30px 100px 30px;
+  }
+  
+  .container {
+    max-width: 1024px;
+    flex-wrap: wrap;
+  }
+  
+  .widgetContainer {
+    margin: 0px 0px 15px 0px;
+  }
+  
+  .iconBoxTitle {
+    font-size: 18px;
+    line-height: 1.3;
+    letter-spacing: 0.1px;
+  }
+  
+  .headingTitle {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ourFocusSection {
+    margin-top: 0px;
+    margin-bottom: 60px;
+    padding: 55px 20px 55px 20px;
+  }
+  
+  .container {
+    max-width: 767px;
+  }
+  
+  .elementorPositionRight {
+    width: auto;
+    max-width: auto;
+  }
+  
+  .widgetContainer {
+    margin: 0px 0px 5px 0px;
+  }
+  
+  .elementorIcon {
+    font-size: 26px;
+  }
+  
+  .iconBoxTitle {
+    font-size: 16px;
+    line-height: 1.3;
+    letter-spacing: 0.1px;
+  }
+  
+  .headingTitle {
+    font-size: 36px;
+  }
+  
+  .iconBoxWrapper {
+    flex-direction: row-reverse;
+    gap: 15px;
+    text-align: end;
+  }
+}

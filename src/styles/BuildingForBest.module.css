@@ -1,0 +1,623 @@
+/* ===== BUILDING FOR BEST SECTION ===== */
+.elementorSection {
+  position: relative;
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  background-image: url("https://konstruktion.vamtam.com/wp-content/uploads/2022/10/pexels-martin-pe%CC%81chy-2763969.png");
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  margin-top: 80px;
+  padding-top: 60px;
+}
+
+.elementorTopSection {
+  position: relative;
+}
+
+.elementorSectionBoxed {
+  position: relative;
+}
+
+.elementorSectionHeightDefault {
+  position: relative;
+}
+
+.elementorContainer {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  max-width: 1280px;
+}
+
+.elementorColumnGapNo {
+  gap: 0;
+}
+
+.elementorColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorCol33 {
+  width: 33.333%;
+}
+
+.elementorTopColumn {
+  display: flex;
+  min-height: 1px;
+  position: relative;
+}
+
+.elementorWidgetWrap {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.elementorElementPopulated {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  display: flex;
+}
+
+.elementorElement {
+  position: relative;
+  width: 100%;
+}
+
+.elementorWidget {
+  position: relative;
+}
+
+.elementorWidgetContainer {
+  position: relative;
+  width: 100%;
+}
+
+/* ===== LEFT COLUMN STYLES ===== */
+.elementorColumn:first-child > .elementorWidgetWrap > .elementorWidget:not(.elementorWidget__width-auto):not(.elementorWidget__width-initial):not(:last-child):not(.elementor-absolute) {
+  margin-bottom: 0px;
+}
+
+.elementorColumn:first-child > .elementorElementPopulated {
+  padding-block-start: 0px;
+  padding-inline-start: 0px;
+  padding-block-end: 0px;
+  padding-inline-end: 0px;
+}
+
+/* ===== HEADING WIDGET STYLES ===== */
+.elementorWidgetHeading > .elementorWidgetContainer {
+  margin: 0px 0px 25px 0px;
+}
+
+.elementorHeadingTitle {
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+  color: var(--color-black);
+  font-family: 'Roboto', Sans-serif;
+  font-size: 56px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  word-spacing: 0.5px;
+}
+
+.elementorSizeDefault {
+  font-size: 56px;
+}
+
+/* ===== TEXT EDITOR WIDGET STYLES ===== */
+.elementorWidgetTextEditor > .elementorWidgetContainer {
+  margin: 0px 0px 30px 0px;
+}
+
+.elementorWidgetTextEditor p {
+  margin: 0 0 1em 0;
+  color: var(--color-black);
+  font-family: 'Roboto', Sans-serif;
+  font-size: 13px;
+  line-height: 1.9;
+  word-spacing: 0.5px;
+}
+
+.elementorWidgetTextEditor p:empty {
+  display: none;
+}
+
+/* ===== MIDDLE COLUMN STYLES ===== */
+.elementorColumn:nth-child(2) > .elementorElementPopulated {
+  padding-block-start: 0px;
+  padding-inline-start: 0px;
+  padding-block-end: 0px;
+  padding-inline-end: 0px;
+}
+
+/* ===== RIGHT COLUMN STYLES ===== */
+.elementorColumn:last-child > .elementorElementPopulated {
+  padding-block-start: 90px;
+  padding-inline-start: 0px;
+  padding-block-end: 320px;
+  padding-inline-end: 95px;
+}
+
+/* ===== COUNTER WIDGET STYLES ===== */
+.elementorWidgetCounter {
+  width: auto;
+  max-width: auto;
+}
+
+.elementorWidgetCounter > .elementorWidgetContainer {
+  margin: 0px 0px 0px -35px;
+}
+
+.elementorCounter {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+}
+
+/* ===== COUNTER ANIMATION STYLES ===== */
+.elementorCounterNumberWrapper {
+  display: flex;
+  flex: 1;
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 1;
+  text-align: left;
+  font-family: 'Roboto', Sans-serif;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  word-spacing: 0px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.elementorCounterNumber {
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-black);
+  transition: all 0.1s ease-out;
+  min-width: 1.2em;
+  text-align: left;
+}
+
+.elementorCounterNumberPrefix {
+  flex-grow: 1;
+  text-align: end;
+  white-space: pre-wrap;
+  min-width: 0.5em;
+}
+
+.elementorCounterNumberSuffix {
+  flex-grow: 1;
+  text-align: start;
+  white-space: pre-wrap;
+  font-size: 55px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-black);
+  min-width: 0.5em;
+  margin-left: 25px;
+}
+
+/* ===== COUNTER TEXT STYLES ===== */
+  .elementorWidgetCounter + .elementorWidgetTextEditor p {
+    margin: 0;
+    color: var(--color-black);
+    font-family: 'Roboto', Sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: left;
+    margin-top: 12px;
+    padding-left: 0px;
+  }
+
+/* ===== DIVIDER WIDGET STYLES ===== */
+.elementorWidgetDivider {
+  --divider-border-style: solid;
+  --divider-color: var(--color-gray-300);
+  --divider-border-width: 1px;
+}
+
+.elementorDivider {
+  display: flex;
+  padding-block-start: 2px;
+  padding-block-end: 2px;
+}
+
+.elementorDividerSeparator {
+  width: 100%;
+  border-block-start: var(--divider-border-width) var(--divider-border-style) var(--divider-color);
+}
+
+/* ===== BUTTON WIDGET STYLES ===== */
+.elementorWidgetButton {
+  position: relative;
+  width: 100%;
+}
+
+.elementorButton {
+  background-color: transparent;
+  font-family: 'Roboto', Sans-serif;
+  font-size: 18px;
+  margin-top: 14px;
+  font-weight: 400;
+  text-transform: none;
+  font-style: normal;
+  line-height: 1.4;
+  letter-spacing: 0px;
+  word-spacing: 0px;
+  fill: var(--color-black);
+  color: var(--color-black);
+  border-style: solid;
+  border-width: 0px 0px 0px 0px;
+  border-color: var(--color-gray-300);
+  padding: 0px 0px 20px 0px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s;
+}
+
+.elementorButton:hover,
+.elementorButton:focus {
+  color: var(--color-accent);
+}
+
+.elementorButton:hover .elementorButtonIcon,
+.elementorButton:focus .elementorButtonIcon {
+  opacity: 1;
+}
+
+.elementorButtonLink {
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+.elementorSizeSm {
+  font-size: 18px;
+  line-height: 1.4;
+  letter-spacing: 0px;
+}
+
+.elementorButtonWrapper {
+  position: relative;
+}
+
+.elementorButtonContentWrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.elementorButtonIcon {
+  display: flex;
+  align-items: center;
+  font-size: 19px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  margin-left: 20px;
+}
+
+.elementorButtonText {
+  display: inline-block;
+}
+
+.vamtamBtnText {
+  display: inline;
+  padding-bottom: 1px;
+  background-image: linear-gradient(var(--color-accent) 0 0);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  transition: background-size 0.5s, background-position 0s 0.5s;
+}
+
+.elementorButton:hover .vamtamBtnText {
+  background-position: 100% 100%;
+  background-size: 100% 1px;
+}
+
+.elementorButton:not(:hover):not(.hovered) .vamtamBtnText {
+  background-position: 0 100%;
+  background-size: 0% 1px;
+}
+
+/* ===== VAMTAM THEME ICONS ===== */
+.vamtamtheme {
+  /* Using CSS-based arrow instead of font */
+}
+
+.vamtamThemeArrowRight {
+  position: relative;
+  display: inline-block;
+  width: auto;
+  height: auto;
+}
+
+.vamtamThemeArrowRight:before {
+  content: ">";
+  display: inline-block;
+  color: var(--color-accent);
+  font-size: 18px;
+  font-weight: 400;
+  transition: all 0.3s;
+}
+
+.elementorButton:hover .vamtamThemeArrowRight:before {
+  transform: translateX(2px);
+}
+
+/* ===== VAMTAM BUTTON STYLES ===== */
+.vamtamHasThemeWidgetStyles {
+  /* Additional Vamtam theme widget styles */
+}
+
+.elementorAlignJustify {
+  text-align: justify;
+}
+
+.vamtamBtnTextAlign {
+  text-align: start;
+}
+
+.vamtamHasUnderlineAnim {
+  /* Underline animation styles are already defined above */
+}
+
+/* ===== BUTTON CONTAINER BORDER ===== */
+.elementorWidgetButton > .elementorWidgetContainer {
+  border-style: solid;
+  border-width: 0px 0px 1px 0px;
+  border-color: var(--color-gray-300);
+}
+
+.elementorWidgetButton:not(:last-child) > .elementorWidgetContainer {
+  margin-bottom: 20px;
+}
+
+/* Responsive spacing adjustments */
+@media (max-width: 1024px) {
+  .elementorWidgetButton:not(:last-child) > .elementorWidgetContainer {
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementorWidgetButton:not(:last-child) > .elementorWidgetContainer {
+    margin-bottom: 8px;
+  }
+}
+
+/* ===== ANIMATIONS ===== */
+.animated {
+  animation-duration: 1.25s;
+  animation-fill-mode: both;
+}
+
+.fadeIn {
+  animation-name: fadeIn;
+  animation-delay: 0.2s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .elementorSection:not(.elementor-motion-effects-element-type-background) {
+    background-size: contain;
+  }
+  
+  .elementorSection {
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 52px;
+    line-height: 1.1;
+    max-width: 400px;
+  }
+  
+  .elementorWidgetTextEditor p {
+    font-size: 16px;
+  }
+  
+  .elementorColumn:first-child > .elementorWidgetWrap > .elementorWidget:not(.elementorWidget__width-auto):not(.elementorWidget__width-initial):not(:last-child):not(.elementor-absolute) {
+    margin-bottom: 0px;
+  }
+  
+  .elementorColumn:first-child > .elementorElementPopulated {
+    padding-block-start: 0px;
+    padding-inline-start: 20px;
+    padding-block-end: 0px;
+    padding-inline-end: 0px;
+  }
+  
+  .elementorColumn:last-child > .elementorElementPopulated {
+    padding-block-start: 90px;
+    padding-inline-start: 120px;
+    padding-block-end: 240px;
+    padding-inline-end: 0px;
+  }
+  
+  .elementorWidgetCounter .elementorCounterNumberWrapper {
+    font-size: 36px !important;
+    line-height: 1.2;
+    letter-spacing: -2px;
+    word-spacing: -2px;
+    margin-left: 55px;
+  }
+  
+  .elementorWidgetCounter .elementorCounterNumber {
+    font-size: 36px !important;
+  }
+  
+  .elementorWidgetCounter .elementorCounterNumberPrefix {
+    font-size: 36px !important;
+  }
+  
+  .elementorWidgetCounter .elementorCounterNumberSuffix {
+    font-size: 36px !important;
+  }
+  
+  .elementorWidgetCounter + .elementorWidgetTextEditor p {
+    padding-left: 20px;
+  }
+  
+  .elementorDividerSeparator {
+    margin-left: 12px;
+    width: 80%;
+  }
+  
+  .elementorSection > .elementorContainer {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementorSection:not(.elementor-motion-effects-element-type-background) {
+    background-size: 566px auto;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 38px;
+    line-height: 1.1;
+    max-width: 300px;
+  }
+  
+  .elementorWidgetTextEditor p {
+    font-size: 15px;
+  }
+  
+  .elementorWidgetTextEditor > .elementorWidgetContainer {
+    margin: 0px 0px 0px 0px;
+  }
+  
+  .elementorColumn:first-child > .elementorElementPopulated {
+    padding-block-start: 0px;
+    padding-inline-start: 15px;
+    padding-block-end: 0px;
+    padding-inline-end: 0px;
+  }
+  
+  .elementorColumn:last-child > .elementorElementPopulated {
+    padding-block-start: 70px;
+    padding-inline-start: 10px;
+    padding-block-end: 30px;
+    padding-inline-end: 30px;
+  }
+  
+  .elementorWidgetCounter > .elementorWidgetContainer {
+    margin: 0px 0px 0px 0px;
+  }
+  
+  .elementorWidgetCounter .elementorCounterNumberWrapper {
+    font-size: 40px !important;
+    line-height: 1.2;
+    letter-spacing: -3px;
+    word-spacing: -3px;
+    margin-left: -5px;
+  }
+  
+  .elementorWidgetCounter .elementorCounterNumber {
+    font-size: 40px !important;
+  }
+  
+  .elementorWidgetCounter .elementorCounterNumberPrefix {
+    font-size: 40px !important;
+  }
+  
+  .elementorWidgetCounter .elementorCounterNumberSuffix {
+    font-size: 35px !important;
+  }
+  
+  .elementorWidgetCounter + .elementorWidgetTextEditor p {
+    padding-left: 15px;
+  }
+  
+  .elementorDividerSeparator {
+    width: 60%;
+  }
+  
+  .elementorColumn {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .elementorColumn.elementorCol33:first-child {
+    width: 26%;
+  }
+  
+  .elementorColumn.elementorCol33:nth-child(2) {
+    width: 47.333%;
+  }
+  
+  .elementorColumn.elementorCol33:last-child {
+    width: 26%;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  .elementorColumn.elementorCol33:first-child {
+    width: 50%;
+  }
+  
+  .elementorColumn.elementorCol33:last-child {
+    width: 50%;
+  }
+  
+  /* Reduce divider width for tablet view */
+  .elementorDividerSeparator {
+    width: 50%;
+  }
+  
+  /* Add left spacing for tablet view */
+  .elementorColumn:first-child > .elementorElementPopulated {
+    padding-inline-start: 40px;
+  }
+  
+  .elementorWidgetCounter + .elementorWidgetTextEditor p {
+    padding-left: 40px;
+  }
+  
+  .elementorDividerSeparator {
+    margin-left: 40px;
+  }
+}
+
+/* ===== HIDDEN ELEMENTS ===== */
+@media (max-width: 767px) {
+  .elementorHiddenMobile {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .elementorHiddenTablet {
+    display: none;
+  }
+}

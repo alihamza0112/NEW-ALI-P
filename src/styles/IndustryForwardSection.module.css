@@ -1,0 +1,508 @@
+/* ===== INDUSTRY FORWARD SECTION ===== */
+.industryForwardSection {
+  position: relative;
+  margin-top: 80px;
+  margin-bottom: 40px; /* Added bottom margin for better separation */
+  padding: 0 30px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.contentWrapper {
+  display: flex;
+  gap: 0;
+  align-items: flex-start;
+}
+
+.leftColumn {
+  width: 50%;
+  position: relative;
+}
+
+.rightColumn {
+  width: 60%;
+  padding-left: 10%;
+  animation: slideInRight 1s ease-out;
+  height: 100vh;
+  min-height: 600px;
+  position: relative;
+}
+
+.industryImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  overflow: hidden;
+  transform-origin: center center;
+  transition: transform 0.3s ease;
+}
+
+.industryImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transform: scale(1);
+  transition: transform 0.8s ease;
+}
+
+.industryImage:hover {
+  transform: scale(1.05);
+}
+
+/* ===== ELEMENTOR WIDGET WRAP WITH SCROLLABLE CONTAINER ===== */
+.elementorWidgetWrap {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 10px;
+  box-sizing: border-box;
+}
+
+/* Custom Scrollbar Styling - Hidden */
+.elementorWidgetWrap::-webkit-scrollbar {
+  width: 0px;
+  display: none;
+}
+
+.elementorWidgetWrap::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.elementorWidgetWrap::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 0px;
+  transition: background 0.3s ease;
+}
+
+.elementorWidgetWrap::-webkit-scrollbar-thumb:hover {
+  background: transparent;
+}
+
+/* Firefox Scrollbar - Hidden */
+.elementorWidgetWrap {
+  scrollbar-width: none;
+  scrollbar-color: transparent transparent;
+}
+
+/* ===== ELEMENTOR SPACER ===== */
+.elementorSpacer {
+  width: 100%;
+}
+
+.elementorSpacerInner {
+  height: 40vh;
+  min-height: 200px;
+}
+
+/* ===== ELEMENTOR HEADING WITH ANIMATIONS ===== */
+.elementorHeading {
+  width: 100%;
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.elementorHeading:nth-child(2) { animation-delay: 0.2s; }
+.elementorHeading:nth-child(5) { animation-delay: 0.4s; }
+.elementorHeading:nth-child(8) { animation-delay: 0.6s; }
+
+.elementorHeadingTitle {
+  color: #000000;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  font-style: var(--e-global-typography-vamtam_h2-font-style, normal);
+  line-height: var(--e-global-typography-vamtam_h2-line-height, 1.2);
+  letter-spacing: var(--e-global-typography-vamtam_h2-letter-spacing, -0.5px);
+  word-spacing: var(--e-global-typography-vamtam_h2-word-spacing, normal);
+  text-transform: var(--e-global-typography-vamtam_h2-transform, none);
+  text-decoration: var(--e-global-typography-vamtam_h2-decoration, none);
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+/* Removed hover underline effect */
+
+/* ===== ELEMENTOR TEXT EDITOR WITH ANIMATIONS ===== */
+.elementorTextEditor {
+  width: 100%;
+  margin: 20px 0px 0px 0px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.elementorTextEditor:nth-child(3) { animation-delay: 0.3s; }
+.elementorTextEditor:nth-child(6) { animation-delay: 0.5s; }
+.elementorTextEditor:nth-child(9) { animation-delay: 0.7s; }
+
+.elementorTextEditor p {
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #000000;
+  margin: 0 0 1em 0;
+  transition: color 0.3s ease;
+  width: 100%;
+}
+
+
+/* ===== ELEMENTOR BUTTON WITH ENHANCED EFFECTS ===== */
+.elementorButton {
+  width: 100%;
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+  animation-delay: 0.8s;
+}
+
+.elementorButtonWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  justify-content: flex-start;
+}
+
+.elementorButtonLink {
+  background-color: #000000;
+  font-family: var(--e-global-typography-bd4f726-font-family, 'Roboto'), Arial, sans-serif;
+  font-size: var(--e-global-typography-bd4f726-font-size, 15px);
+  font-weight: var(--e-global-typography-bd4f726-font-weight, 600);
+  text-transform: var(--e-global-typography-bd4f726-text-transform, uppercase);
+  line-height: var(--e-global-typography-bd4f726-line-height, 1.2);
+  letter-spacing: var(--e-global-typography-bd4f726-letter-spacing, 1px);
+  color: var(--e-global-color-vamtam_accent_5, #ffffff);
+  border-style: solid;
+  border-width: 2px;
+  border-color: #000000;
+  border-radius: 0;
+  padding: 15px 30px;
+  display: inline-block;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.elementorButtonLink::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.6s ease;
+  z-index: -1;
+}
+
+.elementorButtonLink:hover::before {
+  left: 100%;
+}
+
+.elementorButtonLink:hover,
+.elementorButtonLink:focus {
+  background-color: var(--e-global-color-vamtam_accent_5, #ffffff);
+  color: #000000;
+  border-color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.elementorButtonContentWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.elementorButtonText {
+  display: inline-block;
+}
+
+.vamtamBtnText {
+  display: inline;
+  padding-bottom: var(--vamtam-underline-spacing, 1px);
+  background-image: linear-gradient(var(--vamtam-underline-bg-color, currentColor) 0 0);
+  background-repeat: no-repeat;
+  background-size: 0% var(--vamtam-underline-width, 1px);
+  background-position: 0 100%;
+  transition: background-size 0.5s ease, background-position 0s 0.5s;
+}
+
+.elementorButtonLink:hover .vamtamBtnText {
+  background-position: 100% 100%;
+  background-size: 100% var(--vamtam-underline-width, 1px);
+}
+
+.elementorButtonLink:not(:hover):not(.hovered) .vamtamBtnText {
+  background-position: 0 100%;
+  background-size: 0% var(--vamtam-underline-width, 1px);
+}
+
+/* ===== KEYFRAME ANIMATIONS ===== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+/* ===== SCROLL ANIMATIONS ===== */
+.industryImageWrapper {
+  animation: pulse 6s ease-in-out infinite;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .industryForwardSection {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .rightColumn {
+    padding-left: 5%;
+    height: 100vh;
+    min-height: 500px;
+  }
+  
+  .elementorSpacerInner {
+    height: 30vh;
+  }
+  
+  .industryImageWrapper {
+    height: 100vh;
+    min-height: 500px;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 3rem;
+    line-height: var(--e-global-typography-vamtam_h2-line-height, 1.2);
+    letter-spacing: var(--e-global-typography-vamtam_h2-letter-spacing, normal);
+    word-spacing: var(--e-global-typography-vamtam_h2-word-spacing, normal);
+  }
+  
+  .elementorButtonLink {
+    font-size: var(--e-global-typography-bd4f726-font-size, 15px);
+    line-height: var(--e-global-typography-bd4f726-line-height, 1.2);
+    letter-spacing: var(--e-global-typography-bd4f726-letter-spacing, normal);
+  }
+}
+
+@media (max-width: 767px) {
+  .industryForwardSection {
+    margin-top: -40px;
+    margin-bottom: 0px;
+    padding: 0 20px;
+  }
+  
+  .contentWrapper {
+    flex-direction: column;
+    overflow: visible;
+    height: auto;
+  }
+  
+  .leftColumn {
+    width: 100%;
+    order: 1;
+  }
+  
+  .rightColumn {
+    width: 100%;
+    padding-left: 5%;
+    order: 2;
+    animation: slideInUp 1s ease-out;
+    height: auto;
+    min-height: auto;
+    overflow: visible;
+  }
+  
+  .industryImageWrapper {
+    height: 50vh;
+    min-height: 300px;
+  }
+  
+  .elementorWidgetWrap {
+    overflow: visible;
+    height: auto;
+    padding-right: 0;
+    max-height: none;
+    display: block;
+  }
+  
+  .elementorHeading,
+  .elementorTextEditor,
+  .elementorButton {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+  
+  .elementorWidgetWrap > .elementor-element:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute) {
+    margin-bottom: 0px;
+  }
+  
+  .elementorSpacerInner {
+    height: 20px;
+    min-height: 20px;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 2.5rem;
+    line-height: var(--e-global-typography-vamtam_h2-font-size, 1.2);
+    letter-spacing: var(--e-global-typography-vamtam_h2-letter-spacing, normal);
+    word-spacing: var(--e-global-typography-vamtam_h2-word-spacing, normal);
+  }
+  
+  .elementorTextEditor p {
+    font-size: 1rem;
+  }
+  
+  .elementorButtonLink {
+    font-size: var(--e-global-typography-bd4f726-font-size, 14px);
+    line-height: var(--e-global-typography-bd4f726-line-height, 1.2);
+    letter-spacing: var(--e-global-typography-bd4f726-letter-spacing, normal);
+    padding: 12px 25px;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .industryForwardSection {
+    margin-top: -690px;
+    padding: 0 15px;
+  }
+  
+  .rightColumn {
+    height: auto;
+    min-height: auto;
+    overflow: visible;
+  }
+  
+  .elementorHeadingTitle {
+    font-size: 2rem;
+  }
+  
+  .elementorTextEditor p {
+    font-size: 0.9rem;
+  }
+  
+  .elementorButtonLink {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+  
+  .industryImageWrapper {
+    height: 40vh;
+    min-height: 250px;
+  }
+}
+
+/* ===== ENHANCED HOVER EFFECTS ===== */
+.leftColumn:hover .industryImage {
+  transform: scale(1.05);
+}
+
+/* Removed hover color change effect */
+
+/* ===== LOADING STATES ===== */
+.industryImage {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.industryImage[src] {
+  background: none;
+  animation: none;
+}
+
+/* ===== FOCUS ACCESSIBILITY ===== */
+.elementorButtonLink:focus {
+  outline: 2px solid var(--e-global-color-vamtam_accent_1, #3498db);
+  outline-offset: 2px;
+}
+
+.elementorHeadingTitle:focus {
+  outline: 2px solid var(--e-global-color-vamtam_accent_1, #3498db);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ===== MOTION REDUCE PREFERENCES ===== */
+@media (prefers-reduced-motion: reduce) {
+  .industryForwardSection,
+  .industryForwardSection *,
+  .industryForwardSection *::before,
+  .industryForwardSection *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
